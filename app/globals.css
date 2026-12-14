@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--ff-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--ff-display), Georgia, serif;
+
+  --color-forest-950: #0e2a1a;
+  --color-forest-900: #17422b;
+  --color-forest-800: #1d5736;
+  --color-forest-700: #266f44;
+  --color-forest-600: #2f8a55;
+  --color-forest-500: #3a9d60;
+  --color-leaf: #7ccf5b;
+  --color-lime: #c9f26b;
+  --color-mint: #e2f1d0;
+  --color-sand: #f1e8d3;
+  --color-cream: #faf6ea;
+  --color-clay: #d9784a;
+  --color-clay-dark: #b85d34;
+  --color-ink: #0d1a12;
+
+  --shadow-soft: 0 20px 50px -20px rgba(10, 31, 20, 0.25);
+  --shadow-lift: 0 30px 70px -25px rgba(10, 31, 20, 0.45);
+
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-marquee-rev: marquee-rev 42s linear infinite;
+  --animate-spin-slow: spin 22s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-kenburns: kenburns 22s ease-in-out infinite alternate;
+  --animate-sway: sway 6s ease-in-out infinite;
+  --animate-drift: drift 14s ease-in-out infinite;
+  --animate-pulse-ring: pulse-ring 2.4s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes marquee-rev { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+  @keyframes kenburns { from { transform: scale(1.02) translate3d(0, 0, 0); } to { transform: scale(1.14) translate3d(-1.5%, -1.5%, 0); } }
+  @keyframes sway { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(7deg); } }
+  @keyframes drift { 0%,100% { transform: translate(0,0) rotate(0deg); } 50% { transform: translate(18px,-24px) rotate(12deg); } }
+  @keyframes pulse-ring { 0% { transform: scale(0.8); opacity: 0.8; } 100% { transform: scale(2.1); opacity: 0; } }
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+body {
+  /* Site-wide theme: teal sky → sunset orange → coral → deep blue glow (swirl-light look) */
+  background-color: #fdeedd;
+  background-image: linear-gradient(180deg, #d4eef0 0%, #fde8d3 22%, #fbd6c0 42%, #d3ebee 62%, #fde5cd 80%, #f9d2bd 100%);
+  background-repeat: no-repeat;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(40% 42% at 88% 14%, rgba(240, 140, 70, 0.42), transparent 70%),
+    radial-gradient(34% 38% at 98% 52%, rgba(40, 165, 175, 0.38), transparent 70%),
+    radial-gradient(36% 46% at 0% 46%, rgba(30, 90, 145, 0.26), transparent 70%),
+    radial-gradient(46% 40% at 46% 104%, rgba(235, 100, 80, 0.30), transparent 70%);
+}
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.55;
+  background: repeating-radial-gradient(circle at 74% 66%, rgba(240, 140, 70, 0.16) 0 1.5px, transparent 1.5px 20px);
+  -webkit-mask-image: radial-gradient(42% 46% at 74% 66%, #000, transparent 72%);
+  mask-image: radial-gradient(42% 46% at 74% 66%, #000, transparent 72%);
+}
+h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; line-height: 1.08; }
+::selection { background: var(--color-lime); color: var(--color-forest-900); }
+img { -webkit-user-drag: none; }
+
+@layer utilities {
+  .bg-leaves { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'><g fill='none' stroke='%23ffffff' stroke-opacity='0.07' stroke-width='1.4' stroke-linecap='round'><path d='M30 60c0-18 12-28 30-28 0 18-12 28-30 28zM30 60l18-18'/><path d='M100 120c0-14 10-22 24-22 0 14-10 22-24 22zM100 120l14-14'/><path d='M110 30c-10-4-16-12-14-24 11 2 17 11 14 24zM110 30l-10-18'/></g></svg>"); }
+  .bg-leaves-dark { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'><g fill='none' stroke='%2317422b' stroke-opacity='0.09' stroke-width='1.4' stroke-linecap='round'><path d='M30 60c0-18 12-28 30-28 0 18-12 28-30 28zM30 60l18-18'/><path d='M100 120c0-14 10-22 24-22 0 14-10 22-24 22zM100 120l14-14'/><path d='M110 30c-10-4-16-12-14-24 11 2 17 11 14 24zM110 30l-10-18'/></g></svg>"); }
+  .bg-nature-dark { background-color: #0f3a4a; background-image: radial-gradient(70% 60% at 88% 8%, rgba(240,140,70,.34), transparent 62%), radial-gradient(60% 60% at 0% 100%, rgba(40,165,175,.28), transparent 62%), linear-gradient(160deg, #14485a 0%, #0f3a4a 55%, #0b2c3b 100%); }
+  .bg-nature-light { background: transparent; }
+  .container-x { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: 1.25rem; }
+  @media (min-width: 640px) { .container-x { padding-inline: 2rem; } }
+  @media (min-width: 1024px) { .container-x { padding-inline: 3rem; } }
+  .section-y { padding-block: 1.3rem; }
+  @media (min-width: 1024px) { .section-y { padding-block: 2rem; } }
+
+  .grain::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.07; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .arch { border-radius: 999px 999px 28px 28px; }
+  .leaf-r { border-radius: 0 72px 0 72px; }
+  .leaf-l { border-radius: 72px 0 72px 0; }
+  .text-stroke { -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.35); color: transparent; }
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .glass { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.18); }
+  .hl { font-style: italic; font-weight: 500; color: var(--color-forest-500); position: relative; white-space: nowrap; }
+  .on-dark .hl, .hl-dark { color: var(--color-lime); }
+}
+
+.prose-env p { margin-bottom: 1.25rem; color: rgb(13 26 18 / 0.78); font-size: 1.0625rem; line-height: 1.85; }
+.prose-env h2 { font-size: 1.85rem; margin: 2.5rem 0 1rem; }
+.prose-env ul { margin: 0 0 1.5rem; display: grid; gap: .6rem; }
+.prose-env ul li { position: relative; padding-left: 1.75rem; color: rgb(13 26 18 / 0.8); }
+.prose-env ul li::before { content: ""; position: absolute; left: 0; top: .6em; width: .6rem; height: .6rem; border-radius: 0 100% 0 100%; background: var(--color-leaf); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* One shared light theme: dawn sky → warm sun → cream. Starts/ends on cream so neighbouring sections blend without seams. */
+.bg-sky-nature { background: transparent; }
+
+/* 3D photo ring used in the footer */
+.ring3d { --w: 7.5rem; --h: 10rem; --r: 7rem; perspective: 1100px; }
+@media (min-width: 640px) { .ring3d { --w: 10rem; --h: 13.5rem; --r: 11rem; } }
+.ring3d-track { position: relative; width: var(--w); height: var(--h); margin-inline: auto; transform-style: preserve-3d; animation: ring-spin 15s linear infinite; }
+.ring3d:hover .ring3d-track { animation-play-state: paused; }
+.ring3d-card { position: absolute; inset: 0; backface-visibility: hidden; transform: rotateY(var(--a)) translateZ(var(--r)); box-shadow: 0 20px 40px rgba(0,0,0,.45); }
+@keyframes ring-spin { from { transform: rotateX(-6deg) rotateY(0deg); } to { transform: rotateX(-6deg) rotateY(-360deg); } }
+@keyframes ring-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@media (prefers-reduced-motion: reduce) { .ring3d-track { animation: none; } }
+
+/* testimonial cards: endlessly travelling light around the rounded edge */
+@property --ang { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+.glow-card { background: conic-gradient(from var(--ang), rgba(255,255,255,.0) 0deg, #7ccf5b 60deg, #f0a35a 120deg, rgba(255,255,255,0) 190deg, #28a5af 260deg, rgba(255,255,255,0) 330deg); animation: ang-spin 6s linear infinite; }
+@keyframes ang-spin { to { --ang: 360deg; } }
+@keyframes tw-float { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-9px) rotate(.4deg); } }
+@keyframes star-twinkle { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.35); opacity: .7; } }
+@keyframes quote-pulse { 0%,100% { transform: scale(1) rotate(0); } 50% { transform: scale(1.18) rotate(-6deg); } }
+@media (prefers-reduced-motion: reduce) { .glow-card, .tw-float { animation: none !important; } }
+
+.ring3d-bg { --w: 11rem; --h: 9rem; --r: 15rem; }
+@media (min-width: 1024px) { .ring3d-bg { --w: 17rem; --h: 11rem; --r: 26rem; } }
+@media (min-width: 640px) and (max-width: 1023px) { .ring3d-bg { --w: 14rem; --h: 10rem; --r: 20rem; } }
+.ring3d-bg { height: 0; }
+.ring3d-bg .ring3d-track { top: calc(var(--h) / -2); }
+
+.star-shape { clip-path: polygon(50.0% 0.0%, 59.1% 10.0%, 71.7% 5.0%, 75.6% 17.9%, 89.1% 18.8%, 86.9% 32.2%, 98.7% 38.9%, 91.0% 50.0%, 98.7% 61.1%, 86.9% 67.8%, 89.1% 81.2%, 75.6% 82.1%, 71.7% 95.0%, 59.1% 90.0%, 50.0% 100.0%, 40.9% 90.0%, 28.3% 95.0%, 24.4% 82.1%, 10.9% 81.2%, 13.1% 67.8%, 1.3% 61.1%, 9.0% 50.0%, 1.3% 38.9%, 13.1% 32.2%, 10.9% 18.8%, 24.4% 17.9%, 28.3% 5.0%, 40.9% 10.0%); }

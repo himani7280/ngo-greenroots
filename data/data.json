@@ -1,0 +1,4872 @@
+{
+  "Environment": {
+    "fonts": {
+      "stylesheet": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap",
+      "variables": {
+        "--ff-display": "'Fraunces', Georgia, serif",
+        "--ff-body": "'Manrope', system-ui, sans-serif"
+      }
+    },
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "EnvironmentSiteChrome1",
+          "Footer": "EnvironmentSiteChrome1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "HomeHero",
+                "component": "EnvironmentHomeHero1"
+              },
+              {
+                "key": "Ticker",
+                "component": "EnvironmentTicker1"
+              },
+              {
+                "key": "About",
+                "component": "EnvironmentAbout1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              },
+              {
+                "key": "Services",
+                "component": "EnvironmentServices1",
+                "props": {
+                  "limit": 7
+                }
+              },
+              {
+                "key": "Process",
+                "component": "EnvironmentProcess1"
+              },
+              {
+                "key": "Projects",
+                "component": "EnvironmentProjects1",
+                "props": {
+                  "limit": 3,
+                  "filters": false
+                }
+              },
+              {
+                "key": "Testimonials",
+                "component": "EnvironmentTestimonials1"
+              }
+            ]
+          },
+          "aboutus": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentAboutHero1"
+              },
+              {
+                "key": "About",
+                "component": "EnvironmentAbout1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "EnvironmentWhyChooseUs1"
+              },
+              {
+                "key": "Team",
+                "component": "EnvironmentTeam1",
+                "props": {
+                  "limit": 4
+                }
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "MissionVision": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentMissionVisionHero1"
+              },
+              {
+                "key": "MissionVision",
+                "component": "EnvironmentMissionVision1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "whyChooseUs": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentWhyChooseUsHero1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "EnvironmentWhyChooseUs1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "EnvironmentTestimonials1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "service": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentServicesHero1"
+              },
+              {
+                "key": "Services",
+                "component": "EnvironmentServices1"
+              },
+              {
+                "key": "Process",
+                "component": "EnvironmentProcess1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "serviceDetail": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentServiceDetailHero1"
+              },
+              {
+                "key": "ServiceDetail",
+                "component": "EnvironmentServiceDetail1"
+              }
+            ]
+          },
+          "ourProcess": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentProcessHero1"
+              },
+              {
+                "key": "Process",
+                "component": "EnvironmentProcess1"
+              },
+              {
+                "key": "Projects",
+                "component": "EnvironmentProjects1",
+                "props": {
+                  "limit": 3,
+                  "filters": false
+                }
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "ourTeam": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentOurTeamHero1"
+              },
+              {
+                "key": "Team",
+                "component": "EnvironmentTeam1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "teamDetails": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentTeamDetailsHero1"
+              },
+              {
+                "key": "TeamDetail",
+                "component": "EnvironmentTeamDetail1"
+              }
+            ]
+          },
+          "ourPartners": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentPartnersHero1"
+              },
+              {
+                "key": "Partners",
+                "component": "EnvironmentPartners1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "testimonials": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentTestimonialsHero1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "EnvironmentTestimonials1",
+                "props": {
+                  "grid": true
+                }
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "awards": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentAwardsHero1"
+              },
+              {
+                "key": "Awards",
+                "component": "EnvironmentAwards1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "blog": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentBlogHero1"
+              },
+              {
+                "key": "Blog",
+                "component": "EnvironmentBlog1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "blogDetail": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentBlogDetailHero1"
+              },
+              {
+                "key": "BlogDetail",
+                "component": "EnvironmentBlogDetail1"
+              }
+            ]
+          },
+          "faqs": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentFaqHero1"
+              },
+              {
+                "key": "Faq",
+                "component": "EnvironmentFaq1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "contact": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentContactHero1"
+              },
+              {
+                "key": "ContactForm",
+                "component": "EnvironmentContactForm1"
+              },
+              {
+                "key": "Location",
+                "component": "EnvironmentLocation1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "bookVisit": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentVisitHero1"
+              },
+              {
+                "key": "Visit",
+                "component": "EnvironmentVisit1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "privacyPolicy": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentPrivacyHero1"
+              },
+              {
+                "key": "PrivacyPolicy",
+                "component": "EnvironmentPrivacyPolicy1"
+              }
+            ]
+          },
+          "termsConditions": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentTermsHero1"
+              },
+              {
+                "key": "Terms",
+                "component": "EnvironmentTerms1"
+              }
+            ]
+          },
+          "disclaimer": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentDisclaimerHero1"
+              },
+              {
+                "key": "Disclaimer",
+                "component": "EnvironmentDisclaimer1"
+              }
+            ]
+          },
+          "sitemap": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentSitemapHero1"
+              },
+              {
+                "key": "Sitemap",
+                "component": "EnvironmentSitemap1"
+              }
+            ]
+          },
+          "thankyou": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentThankYouHero1"
+              },
+              {
+                "key": "ThankYou",
+                "component": "EnvironmentThankYou1"
+              }
+            ]
+          },
+          "projects": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentProjectsHero1"
+              },
+              {
+                "key": "Projects",
+                "component": "EnvironmentProjects1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "projectDetail": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentProjectDetailHero1"
+              },
+              {
+                "key": "ProjectDetail",
+                "component": "EnvironmentProjectDetail1"
+              }
+            ]
+          },
+          "campaigns": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentCampaignsHero1"
+              },
+              {
+                "key": "Campaigns",
+                "component": "EnvironmentCampaigns1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "donate": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentDonateHero1"
+              },
+              {
+                "key": "Donate",
+                "component": "EnvironmentDonate1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "EnvironmentTestimonials1",
+                "props": {
+                  "limit": 3
+                }
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "volunteer": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentVolunteerHero1"
+              },
+              {
+                "key": "Volunteer",
+                "component": "EnvironmentVolunteer1"
+              },
+              {
+                "key": "Events",
+                "component": "EnvironmentEvents1",
+                "props": {
+                  "limit": 3
+                }
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "gallery": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentGalleryHero1"
+              },
+              {
+                "key": "Gallery",
+                "component": "EnvironmentGallery1"
+              }
+            ]
+          },
+          "impact": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentImpactHero1"
+              },
+              {
+                "key": "Impact",
+                "component": "EnvironmentImpact1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          },
+          "events": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "EnvironmentEventsHero1"
+              },
+              {
+                "key": "Events",
+                "component": "EnvironmentEvents1"
+              },
+              {
+                "key": "PhotoStrip",
+                "component": "EnvironmentPhotoStrip1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Hero": {
+        "variants": {
+          "EnvironmentAboutHero1": {
+            "title": "About Us",
+            "image": "/img/forest-mist.webp",
+            "subtitle": "Fifteen years of people-powered conservation"
+          },
+          "EnvironmentContactHero1": {
+            "title": "Contact Us",
+            "image": "/img/lake-dock.webp",
+            "subtitle": "We would love to hear from you"
+          },
+          "EnvironmentBlogHero1": {
+            "title": "Field Notes",
+            "image": "/img/forest-dark.webp",
+            "subtitle": "Stories, science and updates from the field"
+          },
+          "EnvironmentServicesHero1": {
+            "title": "Our Programs",
+            "image": "/img/aerial-forest.webp",
+            "subtitle": "Eight pillars, one living planet"
+          },
+          "EnvironmentProcessHero1": {
+            "title": "How We Work",
+            "image": "/img/forest-rays.webp",
+            "subtitle": "From your donation to a thriving ecosystem"
+          },
+          "EnvironmentBlogDetailHero1": {
+            "title": "Blog Detail",
+            "image": "/img/forest-dark.webp",
+            "parent": {
+              "label": "Blog",
+              "href": "/blog"
+            }
+          },
+          "EnvironmentServiceDetailHero1": {
+            "title": "Program Detail",
+            "image": "/img/aerial-forest.webp",
+            "parent": {
+              "label": "Programs",
+              "href": "/service"
+            }
+          },
+          "EnvironmentMissionVisionHero1": {
+            "title": "Mission & Vision",
+            "image": "/img/mountains.webp",
+            "subtitle": "A future where people and nature thrive together"
+          },
+          "EnvironmentWhyChooseUsHero1": {
+            "title": "Why Choose Us",
+            "image": "/img/green-hills.webp",
+            "subtitle": "Impact you can see, track and verify"
+          },
+          "EnvironmentOurTeamHero1": {
+            "title": "Our Team",
+            "image": "/img/river-forest.webp",
+            "subtitle": "The people behind every sapling"
+          },
+          "EnvironmentTeamDetailsHero1": {
+            "title": "Team Detail",
+            "image": "/img/river-forest.webp",
+            "parent": {
+              "label": "Our Team",
+              "href": "/ourTeam"
+            }
+          },
+          "EnvironmentPartnersHero1": {
+            "title": "Our Partners",
+            "image": "/img/lake-boat.webp",
+            "subtitle": "Stronger together"
+          },
+          "EnvironmentTestimonialsHero1": {
+            "title": "Voices of Change",
+            "image": "/img/sunrise-valley.webp",
+            "subtitle": "Supporters, villagers and volunteers"
+          },
+          "EnvironmentFaqHero1": {
+            "title": "FAQs",
+            "image": "/img/ferns.webp",
+            "subtitle": "Answers before you ask"
+          },
+          "EnvironmentAwardsHero1": {
+            "title": "Awards & Recognition",
+            "image": "/img/pine-sunset.webp",
+            "subtitle": "Honoured by those who share the mission"
+          },
+          "EnvironmentPrivacyHero1": {
+            "title": "Privacy Policy",
+            "image": "/img/forest-mist.webp"
+          },
+          "EnvironmentSitemapHero1": {
+            "title": "Sitemap",
+            "image": "/img/forest-mist.webp"
+          },
+          "EnvironmentDisclaimerHero1": {
+            "title": "Disclaimer",
+            "image": "/img/forest-mist.webp"
+          },
+          "EnvironmentTermsHero1": {
+            "title": "Terms & Conditions",
+            "image": "/img/forest-mist.webp"
+          },
+          "EnvironmentThankYouHero1": {
+            "title": "Thank You",
+            "image": "/img/poppies.webp"
+          },
+          "EnvironmentVisitHero1": {
+            "title": "Plan a Field Visit",
+            "image": "/img/jungle.webp",
+            "subtitle": "Walk the forests you helped grow"
+          },
+          "EnvironmentProjectsHero1": {
+            "title": "Field Projects",
+            "image": "/img/yosemite.webp",
+            "subtitle": "Where your support takes root"
+          },
+          "EnvironmentProjectDetailHero1": {
+            "title": "Project Detail",
+            "image": "/img/yosemite.webp",
+            "parent": {
+              "label": "Projects",
+              "href": "/projects"
+            }
+          },
+          "EnvironmentCampaignsHero1": {
+            "title": "Campaigns",
+            "image": "/img/wind-sunset.webp",
+            "subtitle": "Movements that need you"
+          },
+          "EnvironmentDonateHero1": {
+            "title": "Donate",
+            "image": "/img/hands-plant.webp",
+            "subtitle": "Every rupee grows something"
+          },
+          "EnvironmentVolunteerHero1": {
+            "title": "Volunteer",
+            "image": "/img/volunteer.webp",
+            "subtitle": "Be the change on the ground"
+          },
+          "EnvironmentGalleryHero1": {
+            "title": "Gallery",
+            "image": "/img/coast-sunset.webp",
+            "subtitle": "Nature through our lens"
+          },
+          "EnvironmentImpactHero1": {
+            "title": "Impact Report",
+            "image": "/img/solar-aerial.webp",
+            "subtitle": "Transparent, audited, measurable"
+          },
+          "EnvironmentEventsHero1": {
+            "title": "Events",
+            "image": "/img/beach.webp",
+            "subtitle": "Drives, walks and workshops"
+          }
+        }
+      },
+      "Ticker": {
+        "variants": {
+          "EnvironmentTicker1": {
+            "items": [
+              "Reforestation",
+              "Wildlife Protection",
+              "Ocean Conservation",
+              "Clean Rivers",
+              "Community Energy",
+              "Zero Waste",
+              "Regenerative Farming",
+              "Climate Education"
+            ]
+          }
+        }
+      },
+      "HomeHero": {
+        "variants": {
+          "EnvironmentHomeHero1": {
+            "eyebrow": "Environment & Nature Conservation NGO",
+            "titleLines": [
+              "Heal the earth,",
+              "one living",
+              "forest at a time."
+            ],
+            "highlight": "living",
+            "description": "GreenRoots restores degraded forests, shields endangered wildlife and brings clean water and energy to villages — with communities leading every step.",
+            "primaryCta": {
+              "label": "Plant a Tree",
+              "href": "/donate"
+            },
+            "secondaryCta": {
+              "label": "Explore Our Work",
+              "href": "/service"
+            },
+            "image": "/img/hd-forest-sun.webp",
+            "archImage": "/img/ref-globe-hand.webp",
+            "badgeText": "PLANT • PROTECT • RESTORE • ",
+            "stats": [
+              {
+                "value": 1.2,
+                "decimals": 1,
+                "suffix": "M+",
+                "label": "Trees planted"
+              },
+              {
+                "value": 48,
+                "suffix": "",
+                "label": "Habitats protected"
+              },
+              {
+                "value": 320,
+                "suffix": "+",
+                "label": "Villages empowered"
+              }
+            ],
+            "floatingCard": {
+              "title": "Himalayan Corridor",
+              "text": "86% of 40,000 saplings are thriving after 18 months.",
+              "image": "/img/seedlings.webp"
+            },
+            "scrollLabel": "Scroll",
+            "slides": [
+              {
+                "image": "/img/hd-forest-sun.webp",
+                "caption": "Himalayan forests"
+              },
+              {
+                "image": "/img/hd-waterfall.webp",
+                "caption": "Rivers & springs"
+              },
+              {
+                "image": "/img/hd-elephants-river.webp",
+                "caption": "Elephants of the river"
+              },
+              {
+                "image": "/img/hd-pine-sunset.webp",
+                "caption": "Mountain pine belts"
+              },
+              {
+                "image": "/img/hd-mountains.webp",
+                "caption": "Snow-fed valleys"
+              },
+              {
+                "image": "/img/hd-lake-boat.webp",
+                "caption": "Clean lakes"
+              },
+              {
+                "image": "/img/hd-volunteers-forest.webp",
+                "caption": "Communities planting together"
+              },
+              {
+                "image": "/img/hd-yosemite.webp",
+                "caption": "Wild rivers"
+              }
+            ],
+            "archImages": [
+              "/img/ref-globe-hand.webp",
+              "/img/ref-globe-animals.webp",
+              "/img/hd-forest-rays.webp",
+              "/img/ref-bubble.webp",
+              "/img/hands-plant.webp"
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "EnvironmentAbout1": {
+            "eyebrow": "Who we are",
+            "title": "We are the people who refuse to watch nature disappear.",
+            "highlight": "refuse",
+            "paragraphs": [
+              "GreenRoots began in 2009 when a handful of foresters, students and village elders in Uttarakhand decided to rebuild a burnt hillside — tree by tree, spring by spring."
+            ],
+            "images": {
+              "main": "/img/ref-sunset-hills.webp",
+              "secondary": "/img/ref-planting.webp"
+            },
+            "experience": {
+              "value": 15,
+              "suffix": "+",
+              "label": "Years protecting nature"
+            },
+            "points": [
+              {
+                "icon": "TreePine",
+                "title": "Community-led",
+                "text": "Local families own, plant and guard every project.",
+                "image": "/img/farmer.webp"
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Science-backed",
+                "text": "Ecologists design, monitor and report every hectare.",
+                "image": "/img/seedlings.webp"
+              },
+              {
+                "icon": "BarChart3",
+                "title": "Radically transparent",
+                "text": "Every tree has a GPS tag and a public progress record.",
+                "image": "/img/aerial-forest.webp"
+              }
+            ],
+            "cta": {
+              "label": "Read Our Story",
+              "href": "/aboutus"
+            },
+            "ctaSecondary": {
+              "label": "Meet the Team",
+              "href": "/ourTeam"
+            }
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "EnvironmentServices1": {
+            "eyebrow": "What we do",
+            "title": "Eight pillars that keep the planet breathing",
+            "highlight": "breathing",
+            "description": "From mountain forests to coral reefs, our programs work across ecosystems — always with the people who live closest to them.",
+            "cta": {
+              "label": "View all programs",
+              "href": "/service"
+            },
+            "readMore": "Learn more",
+            "items": [
+              {
+                "slug": "reforestation",
+                "title": "Forest Restoration",
+                "icon": "TreePine",
+                "image": "/img/forest-sun.webp",
+                "short": "Native-species reforestation that rebuilds soil, water and wildlife corridors.",
+                "overview": [
+                  "Forests are the planet's lungs and the first line of defence against floods, drought and heat. Yet India loses thousands of hectares of natural forest every year to fire, farming and fragmentation."
+                ],
+                "highlights": [
+                  "Native nursery with 60+ local species",
+                  "GPS-tagged saplings with 3-year survival monitoring",
+                  "Fire-line management and community patrols",
+                  "Livelihood support through non-timber forest produce"
+                ],
+                "kpis": [
+                  {
+                    "value": "1.2M",
+                    "label": "Trees planted"
+                  },
+                  {
+                    "value": "86%",
+                    "label": "Survival rate"
+                  },
+                  {
+                    "value": "9,400",
+                    "label": "Hectares restored"
+                  }
+                ],
+                "gallery": [
+                  "forest-rays",
+                  "seedlings",
+                  "forest-bridge"
+                ],
+                "approach": [
+                  "Survey degraded land and soil",
+                  "Raise native saplings in village nurseries",
+                  "Plant in monsoon with community crews",
+                  "Monitor, protect and report for 3 years"
+                ]
+              },
+              {
+                "slug": "wildlife-protection",
+                "title": "Wildlife Protection",
+                "icon": "PawPrint",
+                "image": "/img/ref-tiger.webp",
+                "short": "Safe corridors, anti-poaching support and human–wildlife coexistence.",
+                "overview": [
+                  "As habitats shrink, big cats, elephants and countless smaller species are pushed into conflict with people. Retaliation and poaching push many towards local extinction."
+                ],
+                "highlights": [
+                  "Camera-trap monitoring across 12 landscapes",
+                  "Predator-proof corrals for 1,800 families",
+                  "Rapid-response teams for human–wildlife conflict",
+                  "Anti-poaching training and equipment for forest guards"
+                ],
+                "kpis": [
+                  {
+                    "value": "12",
+                    "label": "Landscapes monitored"
+                  },
+                  {
+                    "value": "1,800",
+                    "label": "Families protected"
+                  },
+                  {
+                    "value": "−63%",
+                    "label": "Livestock losses"
+                  }
+                ],
+                "gallery": [
+                  "ref-tiger-log",
+                  "ref-leopard-tree",
+                  "elephant"
+                ],
+                "approach": [
+                  "Map movement with camera traps",
+                  "Secure corridors with local councils",
+                  "Equip rangers and response teams",
+                  "Compensate and co-design solutions"
+                ]
+              },
+              {
+                "slug": "ocean-conservation",
+                "title": "Ocean & Coastal Care",
+                "icon": "Waves",
+                "image": "/img/turtle.webp",
+                "short": "Mangroves, coral gardens and turtle nesting beaches, defended and restored.",
+                "overview": [
+                  "Coastlines shelter billions of marine creatures and shield millions of people from storms. Mangroves alone store up to five times more carbon per hectare than most forests."
+                ],
+                "highlights": [
+                  "Mangrove nurseries and replanting",
+                  "Turtle nest relocation and hatchling release",
+                  "Coral gardening and reef surveys",
+                  "Alternative livelihoods for fishing families"
+                ],
+                "kpis": [
+                  {
+                    "value": "420 ha",
+                    "label": "Mangroves restored"
+                  },
+                  {
+                    "value": "96,000",
+                    "label": "Hatchlings released"
+                  },
+                  {
+                    "value": "14",
+                    "label": "Reefs surveyed"
+                  }
+                ],
+                "gallery": [
+                  "turtle",
+                  "coral",
+                  "reef"
+                ],
+                "approach": [
+                  "Survey coastal habitat",
+                  "Train local marine guardians",
+                  "Restore mangroves and reefs",
+                  "Track recovery with citizen science"
+                ]
+              },
+              {
+                "slug": "clean-water-rivers",
+                "title": "Clean Rivers & Water",
+                "icon": "Droplets",
+                "image": "/img/ref-lake-mirror.webp",
+                "short": "River-bank cleanups, spring revival and watershed restoration.",
+                "overview": [
+                  "Rivers and springs are quietly disappearing from the Himalayan foothills to the Deccan plateau, leaving millions of people dependent on unsafe or distant water."
+                ],
+                "highlights": [
+                  "Spring-shed mapping and recharge",
+                  "Weekly river-bank cleanup crews",
+                  "Community water-quality testing",
+                  "Village filtration and rainwater harvesting"
+                ],
+                "kpis": [
+                  {
+                    "value": "214",
+                    "label": "Water bodies revived"
+                  },
+                  {
+                    "value": "480 t",
+                    "label": "Waste removed"
+                  },
+                  {
+                    "value": "62,000",
+                    "label": "People with clean water"
+                  }
+                ],
+                "gallery": [
+                  "waterfall",
+                  "river-forest",
+                  "ocean-calm"
+                ],
+                "approach": [
+                  "Map springs and watersheds",
+                  "Build recharge structures",
+                  "Clean banks and plant buffers",
+                  "Test and maintain water quality"
+                ]
+              },
+              {
+                "slug": "renewable-energy",
+                "title": "Community Clean Energy",
+                "icon": "Sun",
+                "image": "/img/solar-aerial.webp",
+                "short": "Solar micro-grids and clean cookstoves that cut both carbon and deforestation.",
+                "overview": [
+                  "Millions of rural households still burn firewood to cook and kerosene to see at night — damaging health and stripping nearby forests."
+                ],
+                "highlights": [
+                  "Village-owned solar micro-grids",
+                  "Smokeless cookstoves for 9,000 homes",
+                  "Solar pumps for farms and nurseries",
+                  "Women-led technician training"
+                ],
+                "kpis": [
+                  {
+                    "value": "38",
+                    "label": "Villages electrified"
+                  },
+                  {
+                    "value": "9,000",
+                    "label": "Cookstoves installed"
+                  },
+                  {
+                    "value": "21,000 t",
+                    "label": "CO₂ avoided / year"
+                  }
+                ],
+                "gallery": [
+                  "solar-aerial",
+                  "solar-field",
+                  "wind-sunset"
+                ],
+                "approach": [
+                  "Assess energy needs with village councils",
+                  "Install and commission systems",
+                  "Train local technicians",
+                  "Monitor usage and savings"
+                ]
+              },
+              {
+                "slug": "plastic-waste-zero",
+                "title": "Zero Waste & Recycling",
+                "icon": "Recycle",
+                "image": "/img/sorting.webp",
+                "short": "Segregation, composting and recycling systems that keep plastic out of nature.",
+                "overview": [
+                  "Every minute, a truckload of plastic enters our oceans and rivers. Most of it begins as everyday waste on land that never found a proper system."
+                ],
+                "highlights": [
+                  "Door-to-door segregation drives",
+                  "Composting units for markets and schools",
+                  "Waste-picker cooperatives with fair wages",
+                  "Plastic-free events toolkit"
+                ],
+                "kpis": [
+                  {
+                    "value": "3,200 t",
+                    "label": "Waste diverted"
+                  },
+                  {
+                    "value": "540",
+                    "label": "Waste-pickers employed"
+                  },
+                  {
+                    "value": "210",
+                    "label": "Schools plastic-free"
+                  }
+                ],
+                "gallery": [
+                  "sorting",
+                  "bins",
+                  "compost-bins"
+                ],
+                "approach": [
+                  "Audit local waste streams",
+                  "Set up collection and sorting",
+                  "Create markets for recyclables",
+                  "Educate households and schools"
+                ]
+              },
+              {
+                "slug": "sustainable-farming",
+                "title": "Regenerative Agriculture",
+                "icon": "Sprout",
+                "image": "/img/farmer.webp",
+                "short": "Soil-healing, water-wise farming that feeds families and protects forests.",
+                "overview": [
+                  "Farmers are both the most affected by climate change and the best placed to fight it. Healthy soil stores carbon, holds water and delivers better harvests."
+                ],
+                "highlights": [
+                  "Farmer field schools and demo plots",
+                  "Agroforestry with fruit and fodder trees",
+                  "Native seed banks run by women",
+                  "Direct market linkages for organic produce"
+                ],
+                "kpis": [
+                  {
+                    "value": "7,800",
+                    "label": "Farmers trained"
+                  },
+                  {
+                    "value": "+34%",
+                    "label": "Average income gain"
+                  },
+                  {
+                    "value": "−72%",
+                    "label": "Chemical inputs"
+                  }
+                ],
+                "gallery": [
+                  "farmer",
+                  "wheat",
+                  "soil"
+                ],
+                "approach": [
+                  "Soil testing and planning",
+                  "Field-school training",
+                  "Agroforestry and water harvesting",
+                  "Market access and certification"
+                ]
+              },
+              {
+                "slug": "climate-education",
+                "title": "Climate Education",
+                "icon": "GraduationCap",
+                "image": "/img/kids.webp",
+                "short": "Nature clubs, teacher training and youth fellowships that grow eco-leaders.",
+                "overview": [
+                  "The generation inheriting the climate crisis deserves tools, not just warnings. Education turns fear into action and curiosity into careers."
+                ],
+                "highlights": [
+                  "Eco-clubs in 600 schools",
+                  "Teacher training and open curriculum",
+                  "School forests and kitchen gardens",
+                  "Youth conservation fellowship"
+                ],
+                "kpis": [
+                  {
+                    "value": "600",
+                    "label": "Schools reached"
+                  },
+                  {
+                    "value": "94,000",
+                    "label": "Students engaged"
+                  },
+                  {
+                    "value": "120",
+                    "label": "Fellows placed"
+                  }
+                ],
+                "gallery": [
+                  "kids",
+                  "volunteer",
+                  "seedlings"
+                ],
+                "approach": [
+                  "Train teachers and club leaders",
+                  "Create school forests",
+                  "Run youth projects",
+                  "Place fellows in field teams"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "EnvironmentWhyChooseUs1": {
+            "eyebrow": "Why choose GreenRoots",
+            "title": "Because your trust deserves proof, not promises",
+            "highlight": "proof",
+            "description": "We built GreenRoots so that every supporter can follow their gift all the way into the soil, the river or the habitat it protects.",
+            "image": "/img/ref-diorama.webp",
+            "imageSecondary": "/img/ref-globe-animals.webp",
+            "items": [
+              {
+                "icon": "MapPin",
+                "title": "Every tree geo-tagged",
+                "text": "Track your sapling on a live map and watch it grow for three years.",
+                "image": "/img/seedlings.webp"
+              },
+              {
+                "icon": "Receipt",
+                "title": "88% to the field",
+                "text": "88% of every rupee goes straight to field programs. Our audits are public.",
+                "image": "/img/leopard.webp"
+              },
+              {
+                "icon": "Users",
+                "title": "Local ownership",
+                "text": "Villagers lead each project, so protection outlasts our presence.",
+                "image": "/img/farmer.webp"
+              },
+              {
+                "icon": "Microscope",
+                "title": "Science at the core",
+                "text": "Ecologists design and monitor all work against measurable targets.",
+                "image": "/img/diver.webp"
+              },
+              {
+                "icon": "BadgeCheck",
+                "title": "Independently audited",
+                "text": "Annual financial and impact audits by leading third parties.",
+                "image": "/img/big-tree.webp"
+              },
+              {
+                "icon": "HeartHandshake",
+                "title": "80G tax benefit",
+                "text": "Donations are eligible for tax deductions under Section 80G.",
+                "image": "/img/hands-plant.webp"
+              }
+            ],
+            "counters": [
+              {
+                "value": 88,
+                "suffix": "%",
+                "label": "Funds to programs"
+              },
+              {
+                "value": 100,
+                "suffix": "%",
+                "label": "Trees geo-tagged"
+              },
+              {
+                "value": 15,
+                "suffix": "",
+                "label": "Years of impact"
+              }
+            ],
+            "cta": {
+              "label": "See our impact report",
+              "href": "/impact"
+            }
+          }
+        }
+      },
+      "Process": {
+        "variants": {
+          "EnvironmentProcess1": {
+            "eyebrow": "How we work",
+            "title": "From a single seed to a self-sustaining ecosystem",
+            "highlight": "self-sustaining",
+            "description": "Our five-step approach turns every contribution into measurable, long-lasting recovery.",
+            "image": "/img/forest-rays.webp",
+            "steps": [
+              {
+                "number": "01",
+                "icon": "Search",
+                "title": "Listen & assess",
+                "text": "Ecologists and villagers survey the land, water and wildlife together to decide what is needed most.",
+                "image": "/img/ref-canopy.webp"
+              },
+              {
+                "number": "02",
+                "icon": "Sprout",
+                "title": "Plan & prepare",
+                "text": "We design a restoration plan, train local teams and raise native saplings in community nurseries.",
+                "image": "/img/ref-misty-valley.webp"
+              },
+              {
+                "number": "03",
+                "icon": "Shovel",
+                "title": "Plant & protect",
+                "text": "Volunteers and village crews plant at the right season, then guard what they have grown.",
+                "image": "/img/ref-planting.webp"
+              },
+              {
+                "number": "04",
+                "icon": "Activity",
+                "title": "Monitor & report",
+                "text": "Sensors, drones and field surveys track survival and biodiversity, with public updates every quarter.",
+                "image": "/img/ref-pink-tree.webp"
+              },
+              {
+                "number": "05",
+                "icon": "HandHeart",
+                "title": "Hand over & scale",
+                "text": "Ownership passes to the community while we share the model with new landscapes.",
+                "image": "/img/ref-globe-hand.webp"
+              }
+            ],
+            "cta": {
+              "label": "Fund a project",
+              "href": "/projects"
+            }
+          }
+        }
+      },
+      "MissionVision": {
+        "variants": {
+          "EnvironmentMissionVision1": {
+            "mission": {
+              "eyebrow": "Our mission",
+              "title": "To protect and restore natural ecosystems with the communities who depend on them.",
+              "text": "We turn donations into thriving forests, safe wildlife corridors, clean rivers and resilient livelihoods — measured, transparent and owned by local people.",
+              "image": "/img/hills-sunrise.webp",
+              "points": [
+                "Restore degraded land with native species",
+                "Defend wildlife and the habitats they need",
+                "Empower communities as lifelong guardians"
+              ]
+            },
+            "vision": {
+              "eyebrow": "Our vision",
+              "title": "A thriving India where every river runs clean, every forest is alive and every child inherits a living planet.",
+              "text": "By 2035 we aim to restore 100,000 hectares, secure 100 wildlife corridors and bring clean energy to 1,000 villages.",
+              "image": "/img/ref-silhouettes.webp",
+              "targets": [
+                {
+                  "value": "10M",
+                  "label": "Trees by 2030"
+                },
+                {
+                  "value": "100",
+                  "label": "Wildlife corridors"
+                },
+                {
+                  "value": "1,000",
+                  "label": "Clean-energy villages"
+                }
+              ]
+            },
+            "values": {
+              "eyebrow": "What guides us",
+              "title": "Our core values",
+              "items": [
+                {
+                  "icon": "Leaf",
+                  "title": "Nature first",
+                  "text": "Every decision starts with what is best for the ecosystem.",
+                  "image": "/img/hands-tree.webp"
+                },
+                {
+                  "icon": "Users",
+                  "title": "People together",
+                  "text": "Conservation only lasts when communities lead it.",
+                  "image": "/img/volunteer.webp"
+                },
+                {
+                  "icon": "Eye",
+                  "title": "Radical honesty",
+                  "text": "We publish our wins, our failures and our finances.",
+                  "image": "/img/sunrise-hill.webp"
+                },
+                {
+                  "icon": "Microscope",
+                  "title": "Evidence-led",
+                  "text": "We measure, learn and adapt using the best science.",
+                  "image": "/img/fox.webp"
+                },
+                {
+                  "icon": "Scale",
+                  "title": "Justice & equity",
+                  "text": "Climate action must be fair to those who did the least to cause it.",
+                  "image": "/img/coast-sunset.webp"
+                },
+                {
+                  "icon": "Infinity",
+                  "title": "Long-term thinking",
+                  "text": "We commit for decades, not just for campaigns.",
+                  "image": "/img/lone-tree.webp"
+                }
+              ]
+            },
+            "timeline": {
+              "eyebrow": "Our journey",
+              "title": "Fifteen years of growth",
+              "items": [
+                {
+                  "year": "2009",
+                  "title": "First saplings",
+                  "text": "Founded in Dehradun; 5,000 trees planted on a burnt hillside."
+                },
+                {
+                  "year": "2012",
+                  "title": "Community nurseries",
+                  "text": "First village-run native nurseries across Uttarakhand."
+                },
+                {
+                  "year": "2015",
+                  "title": "Wildlife program",
+                  "text": "Launched camera-trap monitoring and predator-proof corrals."
+                },
+                {
+                  "year": "2018",
+                  "title": "Coasts & rivers",
+                  "text": "Mangrove restoration and river-cleanup crews begin."
+                },
+                {
+                  "year": "2021",
+                  "title": "Clean energy",
+                  "text": "First 12 solar micro-grid villages electrified."
+                },
+                {
+                  "year": "2025",
+                  "title": "1 million trees",
+                  "text": "Crossed 1.2 million surviving, GPS-verified trees."
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "EnvironmentTeam1": {
+            "eyebrow": "Our people",
+            "title": "Scientists, rangers and storytellers with soil under their nails",
+            "highlight": "soil",
+            "description": "A diverse team of 140 conservationists works across 14 states.",
+            "viewProfile": "View profile",
+            "members": [
+              {
+                "slug": "aarav-rawat",
+                "name": "Dr. Aarav Rawat",
+                "role": "Founder & Director",
+                "image": "/img/p-elder.webp",
+                "quote": "Forests do not need saving from people — they need people who stay.",
+                "bio": [
+                  "Dr. Aarav Rawat is a forest ecologist who founded GreenRoots in 2009 after watching a fire erase the oak forest of his childhood village."
+                ],
+                "expertise": [
+                  "Forest ecology",
+                  "Community forestry",
+                  "Policy"
+                ],
+                "years": 27,
+                "email": "info@xyz.com",
+                "phone": "+1 00000 00000",
+                "socials": [
+                  {
+                    "platform": "LinkedIn",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com"
+                  }
+                ]
+              },
+              {
+                "slug": "meera-nair",
+                "name": "Meera Nair",
+                "role": "Head of Marine Programs",
+                "image": "/img/p-woman2.webp",
+                "quote": "The sea heals quickly when the fishermen are on its side.",
+                "bio": [
+                  "Meera is a marine biologist who leads mangrove, coral and sea-turtle programs along both Indian coasts."
+                ],
+                "expertise": [
+                  "Marine biology",
+                  "Mangroves",
+                  "Fisheries"
+                ],
+                "years": 14,
+                "email": "info@xyz.com",
+                "phone": "+1 00000 00000",
+                "socials": [
+                  {
+                    "platform": "LinkedIn",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com"
+                  }
+                ]
+              },
+              {
+                "slug": "kabir-singh",
+                "name": "Kabir Singh",
+                "role": "Wildlife Conservation Lead",
+                "image": "/img/p-man1.webp",
+                "quote": "Coexistence is a skill, and villages are already teaching it.",
+                "bio": [
+                  "Kabir manages camera-trap research and human–wildlife conflict response across 12 landscapes."
+                ],
+                "expertise": [
+                  "Camera traps",
+                  "Conflict mitigation",
+                  "Ranger training"
+                ],
+                "years": 12,
+                "email": "info@xyz.com",
+                "phone": "+1 00000 00000",
+                "socials": [
+                  {
+                    "platform": "LinkedIn",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com"
+                  }
+                ]
+              },
+              {
+                "slug": "ananya-iyer",
+                "name": "Ananya Iyer",
+                "role": "Director, Community Programs",
+                "image": "/img/p-smile.webp",
+                "quote": "No project survives if the village is not proud of it.",
+                "bio": [
+                  "Ananya leads our community engagement, women's collectives and livelihoods work."
+                ],
+                "expertise": [
+                  "Livelihoods",
+                  "Gender",
+                  "Participatory design"
+                ],
+                "years": 11,
+                "email": "info@xyz.com",
+                "phone": "+1 00000 00000",
+                "socials": [
+                  {
+                    "platform": "LinkedIn",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com"
+                  }
+                ]
+              },
+              {
+                "slug": "rohan-mehta",
+                "name": "Rohan Mehta",
+                "role": "Clean Energy Engineer",
+                "image": "/img/p-man2.webp",
+                "quote": "Light and clean air should not depend on a postcode.",
+                "bio": [
+                  "Rohan designs and commissions solar micro-grids and cookstove programs for off-grid villages."
+                ],
+                "expertise": [
+                  "Solar design",
+                  "Micro-grids",
+                  "Training"
+                ],
+                "years": 9,
+                "email": "info@xyz.com",
+                "phone": "+1 00000 00000",
+                "socials": [
+                  {
+                    "platform": "LinkedIn",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com"
+                  }
+                ]
+              },
+              {
+                "slug": "sana-khan",
+                "name": "Sana Khan",
+                "role": "Head of Water & Rivers",
+                "image": "/img/p-woman5.webp",
+                "quote": "Rivers are memory. Cleaning them is how we remember.",
+                "bio": [
+                  "Sana, a hydrologist, leads spring revival, river cleanups and community water quality testing."
+                ],
+                "expertise": [
+                  "Hydrology",
+                  "Spring-shed revival",
+                  "Water quality"
+                ],
+                "years": 10,
+                "email": "info@xyz.com",
+                "phone": "+1 00000 00000",
+                "socials": [
+                  {
+                    "platform": "LinkedIn",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com"
+                  }
+                ]
+              },
+              {
+                "slug": "devika-rao",
+                "name": "Devika Rao",
+                "role": "Director, Partnerships & Giving",
+                "image": "/img/p-woman4.webp",
+                "quote": "Generosity multiplies when it can see where it lands.",
+                "bio": [
+                  "Devika builds relationships with donors, companies and funders and runs our transparency reporting."
+                ],
+                "expertise": [
+                  "Fundraising",
+                  "CSR",
+                  "Reporting"
+                ],
+                "years": 13,
+                "email": "info@xyz.com",
+                "phone": "+1 00000 00000",
+                "socials": [
+                  {
+                    "platform": "LinkedIn",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com"
+                  }
+                ]
+              },
+              {
+                "slug": "arjun-patel",
+                "name": "Arjun Patel",
+                "role": "Director, Education & Youth",
+                "image": "/img/p-redhead.webp",
+                "quote": "Children who plant a tree rarely forget the forest.",
+                "bio": [
+                  "Arjun designs the eco-club curriculum and the youth fellowship that reach 600 schools."
+                ],
+                "expertise": [
+                  "Curriculum design",
+                  "Youth leadership",
+                  "Teacher training"
+                ],
+                "years": 8,
+                "email": "info@xyz.com",
+                "phone": "+1 00000 00000",
+                "socials": [
+                  {
+                    "platform": "LinkedIn",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Awards": {
+        "variants": {
+          "EnvironmentAwards1": {
+            "eyebrow": "Recognition",
+            "title": "Honoured for results, driven by purpose",
+            "description": "Sample recognitions shown for demonstration purposes.",
+            "items": [
+              {
+                "year": "2025",
+                "icon": "Trophy",
+                "title": "National Green Impact Award",
+                "org": "Sustainability Forum",
+                "text": "For restoring 9,000+ hectares through community-led forestry.",
+                "image": "/img/pine-sunset.webp"
+              },
+              {
+                "year": "2024",
+                "icon": "Award",
+                "title": "Best Transparency in Giving",
+                "org": "Philanthropy Index",
+                "text": "Highest score for public reporting and donor tracking.",
+                "image": "/img/hands-plant.webp"
+              },
+              {
+                "year": "2023",
+                "icon": "Medal",
+                "title": "Wildlife Guardian Prize",
+                "org": "Biodiversity Council",
+                "text": "For reducing livestock losses to predators by 63%.",
+                "image": "/img/leopard.webp"
+              },
+              {
+                "year": "2022",
+                "icon": "Star",
+                "title": "Clean Rivers Champion",
+                "org": "Water Alliance",
+                "text": "For reviving 200+ springs and water bodies.",
+                "image": "/img/waterfall.webp"
+              },
+              {
+                "year": "2021",
+                "icon": "Zap",
+                "title": "Community Energy Excellence",
+                "org": "Renewables Summit",
+                "text": "For women-led solar micro-grid training.",
+                "image": "/img/solar-field.webp"
+              },
+              {
+                "year": "2019",
+                "icon": "Sparkles",
+                "title": "Youth Engagement Award",
+                "org": "Education Trust",
+                "text": "For eco-clubs reaching 300 schools.",
+                "image": "/img/kids.webp"
+              }
+            ],
+            "counters": [
+              {
+                "value": 22,
+                "suffix": "",
+                "label": "Awards & honours"
+              },
+              {
+                "value": 9,
+                "suffix": "",
+                "label": "Years of audits"
+              },
+              {
+                "value": 4,
+                "suffix": "★",
+                "label": "Charity rating"
+              }
+            ]
+          }
+        }
+      },
+      "Partners": {
+        "variants": {
+          "EnvironmentPartners1": {
+            "eyebrow": "Our allies",
+            "title": "Stronger together: the partners behind our work",
+            "highlight": "together",
+            "description": "Governments, scientists, companies and communities collaborate with GreenRoots on every landscape.",
+            "items": [
+              {
+                "name": "Himalaya Forest Trust",
+                "type": "Forestry",
+                "icon": "Mountain"
+              },
+              {
+                "name": "Bluewave Marine Lab",
+                "type": "Research",
+                "icon": "Waves"
+              },
+              {
+                "name": "Sunrise Renewables",
+                "type": "Energy",
+                "icon": "Sun"
+              },
+              {
+                "name": "Greenfield Bank CSR",
+                "type": "Corporate",
+                "icon": "Landmark"
+              },
+              {
+                "name": "Wild Earth Institute",
+                "type": "Science",
+                "icon": "Microscope"
+              },
+              {
+                "name": "River Guardians Network",
+                "type": "Community",
+                "icon": "Droplets"
+              },
+              {
+                "name": "TerraTech Labs",
+                "type": "Technology",
+                "icon": "Cpu"
+              },
+              {
+                "name": "Open Seeds Collective",
+                "type": "Agriculture",
+                "icon": "Sprout"
+              },
+              {
+                "name": "Kalpavriksha Fund",
+                "type": "Philanthropy",
+                "icon": "HeartHandshake"
+              },
+              {
+                "name": "State Forest Dept.",
+                "type": "Government",
+                "icon": "Building2"
+              },
+              {
+                "name": "EcoSchools Alliance",
+                "type": "Education",
+                "icon": "GraduationCap"
+              },
+              {
+                "name": "Coast Watch India",
+                "type": "Conservation",
+                "icon": "Anchor"
+              }
+            ],
+            "cta": {
+              "title": "Become a partner",
+              "text": "Collaborate on landscape programs, CSR initiatives or research.",
+              "button": "Partner with us",
+              "href": "/contact"
+            }
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "EnvironmentTestimonials1": {
+            "eyebrow": "Voices of change",
+            "title": "What our community says",
+            "highlight": "community",
+            "items": [
+              {
+                "name": "Radhika Sharma",
+                "role": "Monthly donor, Mumbai",
+                "image": "/img/p-smile.webp",
+                "rating": 5,
+                "quote": "I get a GPS pin for every tree I fund. Last month I visited mine — it is taller than my daughter. Nothing else feels this real."
+              },
+              {
+                "name": "Bhim Singh Negi",
+                "role": "Van Panchayat head, Uttarakhand",
+                "image": "/img/p-elder.webp",
+                "rating": 5,
+                "quote": "They did not come to tell us what to do. They asked, then they helped. Now our children guard the forest we plant."
+              },
+              {
+                "name": "Priya Menon",
+                "role": "Volunteer, Kochi",
+                "image": "/img/p-woman2.webp",
+                "rating": 5,
+                "quote": "Cleaning the beach with strangers turned us into a family. I now lead a team of 40 every first Sunday."
+              },
+              {
+                "name": "Vikram Joshi",
+                "role": "CSR Head, Greenfield Bank",
+                "image": "/img/p-man1.webp",
+                "rating": 5,
+                "quote": "GreenRoots's audits and field dashboards made our board comfortable to scale our partnership three times."
+              },
+              {
+                "name": "Lakshmi Devi",
+                "role": "Solar technician, Rajasthan",
+                "image": "/img/p-woman5.webp",
+                "rating": 5,
+                "quote": "I learnt to fix solar panels. Now my village has light and I earn my own income."
+              },
+              {
+                "name": "Dr. Neha Kapoor",
+                "role": "Ecologist, Wildlife Institute",
+                "image": "/img/p-woman4.webp",
+                "rating": 5,
+                "quote": "Rarely do I see conservation data this rigorous from a grassroots organisation. Their monitoring is exemplary."
+              }
+            ]
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "EnvironmentBlog1": {
+            "eyebrow": "Field notes",
+            "title": "Stories from the forest floor",
+            "highlight": "forest floor",
+            "description": "Science, impact and community stories from the field.",
+            "readMore": "Read story",
+            "categories": [
+              "All",
+              "Forests",
+              "Wildlife",
+              "Oceans",
+              "Climate",
+              "Community"
+            ],
+            "items": [
+              {
+                "slug": "why-native-trees-matter",
+                "title": "Why native trees matter more than tree counts",
+                "category": "Forests",
+                "excerpt": "A million saplings mean little if they are the wrong species.",
+                "image": "/img/ref-canopy.webp",
+                "date": "2026-11-18",
+                "author": "Dr. Aarav Rawat",
+                "authorImage": "/img/p-elder.webp",
+                "readTime": "6 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "Planting trees is easy. Growing a forest is hard. Monoculture plantations may look green from a satellite, but underneath they are often silent — without insects, birds or soil life."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Start with what belonged there"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Before we plant, our ecologists study the reference forest nearby: which species form the canopy, which fix nitrogen, which feed pollinators through the dry months. We rebuild that community layer by layer."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "A forest is not a number of trees. It is a conversation between thousands of species.",
+                    "cite": "Dr. Aarav Rawat"
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Three questions we ask for every species"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Is it native to this altitude and soil?",
+                      "Does it support local wildlife through the year?",
+                      "Will the village benefit from it without harming it?"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "The answers shape nursery lists, planting maps and even the timing of monsoon plantation drives. It is slower than counting saplings — but it is how forests come back to life."
+                  }
+                ]
+              },
+              {
+                "slug": "leopards-and-villagers",
+                "title": "Leopards and villagers: how coexistence actually works",
+                "category": "Wildlife",
+                "excerpt": "Predator-proof corrals cost less than one lost goat a year. Fear fell. So did conflict.",
+                "image": "/img/ref-leopard-tree.webp",
+                "date": "2026-10-30",
+                "author": "Kabir Singh",
+                "authorImage": "/img/p-man1.webp",
+                "readTime": "5 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "In the hills of western Maharashtra, leopards share fields, wells and even cattle sheds with farming families. For decades the result was fear — and occasionally retaliation."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "A simple fix with a big effect"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Our teams build low-cost predator-proof corrals with steel mesh and solar lights. Within a year, livestock losses fell by 63% in the pilot villages."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "When people feel safe, they stop seeing the leopard as an enemy.",
+                    "cite": "Kabir Singh"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Camera traps map where leopards actually move",
+                      "Villagers co-design corral locations",
+                      "Rapid-response teams handle emergencies",
+                      "Fast compensation keeps trust intact"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "Coexistence is not romantic. It is practical, local and measurable — and it works."
+                  }
+                ]
+              },
+              {
+                "slug": "mangroves-first-line-of-defence",
+                "title": "Mangroves: the coast's first line of defence",
+                "category": "Oceans",
+                "excerpt": "They store carbon, nurse fish and blunt cyclones.",
+                "image": "/img/coast-aerial.webp",
+                "date": "2026-10-12",
+                "author": "Meera Nair",
+                "authorImage": "/img/p-woman2.webp",
+                "readTime": "7 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "A healthy mangrove belt can reduce wave energy by up to 70%. For coastal villages, it is a seawall that grows itself."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Restoration is mostly about water"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Most failed mangrove plantations fail because the tidal flow was blocked. We start by restoring channels, then let natural recruitment do much of the planting."
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Re-open tidal channels",
+                      "Plant propagules at the right elevation",
+                      "Protect against grazing",
+                      "Monitor crabs and fish as recovery signals"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "In the first three years of our Sundarbans project, fishing catches near restored belts rose by a third."
+                  }
+                ]
+              },
+              {
+                "slug": "plastic-free-river-weekend",
+                "title": "What 400 volunteers removed from one river in a weekend",
+                "category": "Community",
+                "excerpt": "Eleven tonnes of waste, one very large net and a lot of new friendships along the Ganga.",
+                "image": "/img/beach-cleanup.webp",
+                "date": "2026-09-21",
+                "author": "Sana Khan",
+                "authorImage": "/img/p-woman5.webp",
+                "readTime": "4 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "It started with a WhatsApp message. By Saturday morning, 400 volunteers had arrived at the riverbank with gloves, sacks and an unreasonable amount of enthusiasm."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "By the numbers"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "11.2 tonnes of waste removed",
+                      "86% sent for recycling or composting",
+                      "3 kilometres of bank restored",
+                      "38 new monthly volunteers"
+                    ]
+                  },
+                  {
+                    "type": "quote",
+                    "text": "I came for the photo. I stayed for the river.",
+                    "cite": "Volunteer, Haridwar"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Cleanups are not the solution — but they are the doorway through which thousands of people join the movement."
+                  }
+                ]
+              },
+              {
+                "slug": "solar-light-changes-everything",
+                "title": "When the first solar light turned on in Dhani Kheda",
+                "category": "Climate",
+                "excerpt": "A village without a grid now runs its school, clinic and flour mill on sunshine.",
+                "image": "/img/solar-field.webp",
+                "date": "2026-09-02",
+                "author": "Rohan Mehta",
+                "authorImage": "/img/p-man2.webp",
+                "readTime": "5 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "Dhani Kheda is 60 km from the nearest grid line. For generations, evenings meant kerosene lamps and smoky kitchens."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Owned by the village"
+                  },
+                  {
+                    "type": "p",
+                    "text": "The micro-grid is run by a women's collective that collects small monthly fees and maintains the system. Their technicians now serve three neighbouring villages."
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "120 homes connected",
+                      "School and clinic powered",
+                      "Flour mill running on solar",
+                      "Kerosene use down by 94%"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "Clean energy is more than carbon savings. It is study hours, safe births and new businesses after dark."
+                  }
+                ]
+              },
+              {
+                "slug": "how-we-track-every-tree",
+                "title": "How we track every tree — and why we publish it",
+                "category": "Forests",
+                "excerpt": "Drones, GPS tags and a public dashboard make our 1.2 million trees verifiable.",
+                "image": "/img/aerial-forest.webp",
+                "date": "2026-08-14",
+                "author": "Devika Rao",
+                "authorImage": "/img/p-woman4.webp",
+                "readTime": "6 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "Donors increasingly ask a fair question: did the tree I paid for survive? Our answer is a dashboard, not a promise."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Three layers of verification"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "GPS tags on every sapling at planting",
+                      "Drone surveys every six months",
+                      "Random ground audits by third-party ecologists"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "The data is public, including trees that died. Transparency builds trust — and teaches us how to do better."
+                  }
+                ]
+              },
+              {
+                "slug": "fire-lines-save-forests",
+                "title": "Fire lines: the humble trench that saves a forest",
+                "category": "Forests",
+                "excerpt": "A two-metre strip of cleared earth can stop a blaze that would burn for days. Here is how village crews build and guard it.",
+                "image": "/img/forest-dark.webp",
+                "date": "2026-07-29",
+                "author": "Devika Rao",
+                "authorImage": "/img/p-woman4.webp",
+                "readTime": "5 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "Every summer, forest fires race through the Himalayan foothills. Most start small — a discarded match, a pile of burning stubble — and spread through dry pine needles in minutes."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "How a fire line works"
+                  },
+                  {
+                    "type": "p",
+                    "text": "A fire line is a cleared strip, usually two to three metres wide, with no leaves, grass or branches. It does not need to be dramatic. It only needs to take away fuel at the right place and the right time."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "A good fire line is built in winter by people who will defend it in summer.",
+                    "cite": "Devika Rao"
+                  },
+                  {
+                    "type": "h2",
+                    "text": "What our village crews do"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Clear and burn controlled strips before the dry season",
+                      "Patrol ridges on high-risk afternoons",
+                      "Carry hand tools and water backpacks",
+                      "Report smoke to the forest department within minutes"
+                    ],
+                    "text": ""
+                  },
+                  {
+                    "type": "p",
+                    "text": "Since 2022, villages with trained fire crews have lost 74% less forest to fire than neighbouring areas without them."
+                  }
+                ]
+              },
+              {
+                "slug": "elephant-corridors-need-villages",
+                "title": "Elephant corridors only work when villages agree",
+                "category": "Wildlife",
+                "excerpt": "Fences and rules fail without trust. How 12 Assam villages became partners in an elephant corridor.",
+                "image": "/img/elephant.webp",
+                "date": "2026-09-27",
+                "author": "Kabir Singh",
+                "authorImage": "/img/p-man1.webp",
+                "readTime": "6 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "When a herd of elephants walks through a paddy field at night, a farmer can lose a year of income in an hour. It is no surprise that many villagers see elephants as enemies."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Start with the farmer, not the elephant"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Our first step in Assam was not planting or fencing. It was listening to the 12 villages along the corridor, their losses, their fears and their ideas."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Nobody protects what costs them everything. We had to make coexistence cheaper than conflict.",
+                    "cite": "Kabir Singh"
+                  },
+                  {
+                    "type": "h2",
+                    "text": "What changed"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Solar-powered early-warning lights at crossing points",
+                      "Chilli and lemon farming that elephants avoid",
+                      "Compensation paid within 30 days of crop damage",
+                      "Local youth employed as elephant monitors"
+                    ],
+                    "text": ""
+                  },
+                  {
+                    "type": "p",
+                    "text": "Crop raiding incidents have dropped by more than half, and for the first time in a decade, no elephant has been killed in the corridor."
+                  }
+                ]
+              },
+              {
+                "slug": "owls-bats-and-farmers",
+                "title": "Owls, bats and farmers: nature's pest control",
+                "category": "Wildlife",
+                "excerpt": "Barn owls and bats can protect crops better than pesticides. A look at the nest-box program in Maharashtra.",
+                "image": "/img/kingfisher.webp",
+                "date": "2026-08-30",
+                "author": "Ananya Iyer",
+                "authorImage": "/img/p-smile.webp",
+                "readTime": "4 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "A single barn owl family can eat more than a thousand rodents in a breeding season. For a farmer, that is a free guard working the night shift."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Nest boxes, not pesticides"
+                  },
+                  {
+                    "type": "p",
+                    "text": "In 40 villages, we have installed simple wooden nest boxes on poles and old buildings. Farmers learn to recognise the owls and stop using poison that kills them."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "The first time I saw an owl take a rat from my field, I understood.",
+                    "cite": "Ramesh, farmer in Baramati"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Nest boxes cost under ₹800 each",
+                      "Rodent damage down by 40% in pilot fields",
+                      "Pesticide use cut in half on partner farms"
+                    ],
+                    "text": ""
+                  },
+                  {
+                    "type": "p",
+                    "text": "Small habitat helpers add up to big ecological benefits — and big savings for farming families."
+                  }
+                ]
+              },
+              {
+                "slug": "why-coral-reefs-matter",
+                "title": "Why coral reefs matter even if you never swim",
+                "category": "Oceans",
+                "excerpt": "A quarter of all ocean species depend on reefs that cover less than one percent of the seabed.",
+                "image": "/img/coral.webp",
+                "date": "2026-08-02",
+                "author": "Meera Nair",
+                "authorImage": "/img/p-woman2.webp",
+                "readTime": "6 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "Coral reefs are often called the rainforests of the sea. They protect coastlines from storms, feed millions of people and support nearly a quarter of marine life."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "A reef under pressure"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Rising sea temperatures cause bleaching: corals expel the algae that give them colour and food. If the heat lasts, the reef dies."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Reefs do not need much from us. They need cooler water, clean water and time.",
+                    "cite": "Meera Nair"
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Our work in Lakshadweep"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Coral nurseries growing heat-tolerant fragments",
+                      "Removal of ghost fishing nets",
+                      "Training island youth as reef rangers",
+                      "Monthly bleaching surveys"
+                    ],
+                    "text": ""
+                  },
+                  {
+                    "type": "p",
+                    "text": "Reef recovery is slow, but the first transplanted colonies are now spawning — a sign the reef can heal."
+                  }
+                ]
+              },
+              {
+                "slug": "turtle-nesting-season-diary",
+                "title": "A night on the beach: olive ridley nesting diary",
+                "category": "Oceans",
+                "excerpt": "Volunteers in Odisha guard thousands of nests every winter. This is what a night on patrol looks like.",
+                "image": "/img/turtle.webp",
+                "date": "2026-07-10",
+                "author": "Sana Khan",
+                "authorImage": "/img/p-woman5.webp",
+                "readTime": "5 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "At 11 PM, the first turtle emerges from the surf. She drags herself up the sand, digs a pit with her flippers and lays around a hundred eggs."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "The patrol"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Our volunteers walk the beach in pairs, marking nests, recording numbers and keeping dogs and lights away from the hatchlings."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Every hatchling that reaches the water is worth the cold and the sleepless nights.",
+                    "cite": "Sana Khan"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Lights turned off along the nesting beach",
+                      "Nests moved only when threatened by tides",
+                      "Hatchling counts recorded for each clutch",
+                      "Fishermen trained to use turtle-safe nets"
+                    ],
+                    "text": ""
+                  },
+                  {
+                    "type": "p",
+                    "text": "Last winter, we protected 3,400 nests and helped more than 190,000 hatchlings reach the sea."
+                  }
+                ]
+              },
+              {
+                "slug": "wind-and-solar-for-villages",
+                "title": "Wind and solar: powering villages that the grid forgot",
+                "category": "Climate",
+                "excerpt": "Hybrid microgrids bring reliable electricity to remote hamlets — and change what is possible after sunset.",
+                "image": "/img/wind-sunset.webp",
+                "date": "2026-08-21",
+                "author": "Rohan Mehta",
+                "authorImage": "/img/p-man2.webp",
+                "readTime": "5 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "In many remote hamlets, the grid arrives rarely, or never. Kerosene lamps and diesel generators are expensive, smoky and unreliable."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "A hybrid microgrid"
+                  },
+                  {
+                    "type": "p",
+                    "text": "By combining solar panels, a small wind turbine and a battery bank, a village can have power day and night, owned and managed by the villagers themselves."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "When the lights come on, the school day gets longer and shops stay open.",
+                    "cite": "Rohan Mehta"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Cold storage for fish and milk",
+                      "Evening classes for children and adults",
+                      "Clean-energy jobs for local technicians",
+                      "Zero diesel and zero smoke"
+                    ],
+                    "text": ""
+                  },
+                  {
+                    "type": "p",
+                    "text": "Each microgrid cuts roughly 60 tonnes of carbon emissions a year, while raising local incomes."
+                  }
+                ]
+              },
+              {
+                "slug": "what-carbon-numbers-really-mean",
+                "title": "What carbon numbers really mean — and how we count ours",
+                "category": "Climate",
+                "excerpt": "A plain-language guide to tonnes of CO₂, offsets and the difference between planting and surviving trees.",
+                "image": "/img/solar-aerial.webp",
+                "date": "2026-06-28",
+                "author": "Arjun Patel",
+                "authorImage": "/img/p-redhead.webp",
+                "readTime": "7 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "Carbon claims are everywhere, but not all are honest. A tonne of CO₂ promised is not the same as a tonne captured and kept."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Three questions we ask"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Is the tree surviving, not just planted?",
+                      "Would the carbon have been captured anyway?",
+                      "Is the result independently verified?"
+                    ],
+                    "text": ""
+                  },
+                  {
+                    "type": "quote",
+                    "text": "A tree that dies in year two stores no carbon. Survival, not planting, is the number that counts.",
+                    "cite": "Arjun Patel"
+                  },
+                  {
+                    "type": "p",
+                    "text": "We count only trees that survive three years, measure growth with field surveys and publish the results in our annual impact report."
+                  }
+                ]
+              },
+              {
+                "slug": "school-eco-clubs-spark-change",
+                "title": "How school eco-clubs spark change at home",
+                "category": "Community",
+                "excerpt": "Children turn waste segregation and tree care into family habits. Stories from 240 school eco-clubs.",
+                "image": "/img/kids.webp",
+                "date": "2026-09-10",
+                "author": "Ananya Iyer",
+                "authorImage": "/img/p-smile.webp",
+                "readTime": "4 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "In a Delhi government school, a Class 6 eco-club discovered that their canteen threw away 40 kilograms of food scraps every day. A month later, it was feeding a compost pit and a school garden."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "From club to household"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Children bring ideas home: no plastic bags, a second bin for wet waste, a balcony of herbs. Parents follow because the idea comes from their child."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "My daughter told me off for throwing a wrapper. She was right.",
+                    "cite": "Parent of a Class 7 student"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Student-run recycling and composting",
+                      "Monthly tree-care days",
+                      "Inter-school eco-quiz",
+                      "Family pledges for plastic-free homes"
+                    ],
+                    "text": ""
+                  }
+                ]
+              },
+              {
+                "slug": "women-led-nurseries",
+                "title": "Women-led nurseries are growing forests and incomes",
+                "category": "Community",
+                "excerpt": "In 60 villages, women's groups raise saplings for restoration and earn a steady income doing it.",
+                "image": "/img/hands-plant.webp",
+                "date": "2026-07-18",
+                "author": "Devika Rao",
+                "authorImage": "/img/p-woman4.webp",
+                "readTime": "5 min read",
+                "content": [
+                  {
+                    "type": "p",
+                    "text": "A native tree nursery needs patience, careful hands and local knowledge of seeds. In our partner villages, those are the skills of women who have farmed and foraged for generations."
+                  },
+                  {
+                    "type": "h2",
+                    "text": "Income that stays in the village"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Each women's group raises 5,000 to 20,000 saplings a year, which we buy at fair prices for restoration projects."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Earlier I waited for money from the city. Now the village sends money to the city.",
+                    "cite": "Savitri Devi, nursery leader"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "60 women-led nurseries",
+                      "Average income of ₹6,000 per month during the season",
+                      "Seeds collected from local mother trees",
+                      "Training in grafting, watering and record-keeping"
+                    ],
+                    "text": ""
+                  },
+                  {
+                    "type": "p",
+                    "text": "Healthy forests start with healthy local economies — and women are leading the way."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "EnvironmentFaq1": {
+            "eyebrow": "Questions & answers",
+            "title": "Everything you want to know before you give or join",
+            "highlight": "before",
+            "description": "Cannot find your answer? Our team will get back to you soon.",
+            "image": "/img/ferns.webp",
+            "groups": [
+              {
+                "name": "Donations",
+                "items": [
+                  {
+                    "q": "How much of my donation reaches the field?",
+                    "a": "88% of every rupee funds field programs. The remaining 12% covers fundraising, audits and administration. Our audited statements are published every year."
+                  },
+                  {
+                    "q": "Is my donation tax-deductible?",
+                    "a": "Yes. Donations from Indian taxpayers are eligible for a 50% deduction under Section 80G. You will receive a receipt by email instantly."
+                  },
+                  {
+                    "q": "Can I donate monthly?",
+                    "a": "Absolutely. Monthly giving helps us plan multi-year projects. You can pause, change or cancel at any time."
+                  },
+                  {
+                    "q": "Can I dedicate a donation as a gift?",
+                    "a": "Yes. Choose 'gift a tree' at checkout and we will send a personalised certificate to your recipient."
+                  }
+                ]
+              },
+              {
+                "name": "Volunteering",
+                "items": [
+                  {
+                    "q": "Do I need experience to volunteer?",
+                    "a": "No. Most of our field days require only enthusiasm and comfortable shoes. Specialists can also apply for technical roles."
+                  },
+                  {
+                    "q": "Can I volunteer remotely?",
+                    "a": "Yes — design, writing, data, translation and fundraising are all needed remotely. Check our volunteer page for open roles."
+                  },
+                  {
+                    "q": "Are volunteer trips safe?",
+                    "a": "All field events are led by trained staff, with briefings, first aid and insurance. We follow strict safety protocols."
+                  }
+                ]
+              },
+              {
+                "name": "Programs",
+                "items": [
+                  {
+                    "q": "How do you decide where to work?",
+                    "a": "We prioritise biodiversity hotspots, degraded landscapes and communities that ask for partnership. Each site is vetted by ecologists."
+                  },
+                  {
+                    "q": "How do you ensure trees survive?",
+                    "a": "We use native species, community guardians, three-year monitoring and replacement planting, with an average survival rate of 86%."
+                  },
+                  {
+                    "q": "Can I visit a project?",
+                    "a": "Yes. You can book a field visit from our website. Visits are scheduled in small groups so we do not disturb wildlife."
+                  }
+                ]
+              }
+            ],
+            "contactCta": {
+              "title": "Still have questions?",
+              "text": "Talk to our supporter care team.",
+              "button": "Contact us",
+              "href": "/contact"
+            }
+          }
+        }
+      },
+      "Projects": {
+        "variants": {
+          "EnvironmentProjects1": {
+            "eyebrow": "Field projects",
+            "title": "Live projects where your support takes root",
+            "highlight": "takes root",
+            "description": "Explore our active landscapes, track progress and fund the next milestone.",
+            "filters": [
+              "All",
+              "Forests",
+              "Wildlife",
+              "Oceans",
+              "Water",
+              "Energy",
+              "Waste"
+            ],
+            "labels": {
+              "raised": "raised",
+              "goal": "goal",
+              "supporters": "supporters",
+              "location": "Location",
+              "status": "Status",
+              "progress": "Progress",
+              "milestones": "Milestones",
+              "support": "Support this project",
+              "details": "View project",
+              "related": "More projects"
+            },
+            "items": [
+              {
+                "slug": "himalayan-forest-corridor",
+                "title": "Himalayan Forest Corridor",
+                "location": "Uttarakhand",
+                "category": "Forests",
+                "status": "Ongoing",
+                "image": "/img/forest-rays.webp",
+                "summary": "Reconnecting 12 forest fragments with a 40,000-tree native corridor.",
+                "overview": [
+                  "The Himalayan foothills are fragmented by roads, farms and fire. Elephants, leopards and thousands of species cannot move between forest patches."
+                ],
+                "goal": 4000000,
+                "raised": 3120000,
+                "supporters": 5210,
+                "milestones": [
+                  {
+                    "label": "Site survey & mapping",
+                    "done": true
+                  },
+                  {
+                    "label": "Village nurseries established",
+                    "done": true
+                  },
+                  {
+                    "label": "First 20,000 trees planted",
+                    "done": true
+                  },
+                  {
+                    "label": "Second planting season",
+                    "done": false
+                  },
+                  {
+                    "label": "Third-party survival audit",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "forest-rays",
+                  "seedlings",
+                  "forest-bridge"
+                ],
+                "stat": {
+                  "value": "40,000",
+                  "label": "Trees planned"
+                }
+              },
+              {
+                "slug": "sundarbans-mangrove-revival",
+                "title": "Sundarbans Mangrove Revival",
+                "location": "West Bengal",
+                "category": "Oceans",
+                "status": "Ongoing",
+                "image": "/img/coast-aerial.webp",
+                "summary": "Restoring tidal channels and 300 hectares of mangroves with fishing communities.",
+                "overview": [
+                  "Cyclones and rising seas have eroded Sundarbans islands. Mangrove belts are their best defence."
+                ],
+                "goal": 3500000,
+                "raised": 2240000,
+                "supporters": 3480,
+                "milestones": [
+                  {
+                    "label": "Tidal channel mapping",
+                    "done": true
+                  },
+                  {
+                    "label": "Nursery of 200,000 propagules",
+                    "done": true
+                  },
+                  {
+                    "label": "150 ha planted",
+                    "done": false
+                  },
+                  {
+                    "label": "Fisher guardian program",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "coast-aerial",
+                  "turtle",
+                  "sea-surface"
+                ],
+                "stat": {
+                  "value": "300 ha",
+                  "label": "Mangroves planned"
+                }
+              },
+              {
+                "slug": "olive-ridley-nesting-shield",
+                "title": "Olive Ridley Nesting Shield",
+                "location": "Odisha",
+                "category": "Oceans",
+                "status": "Ongoing",
+                "image": "/img/turtle.webp",
+                "summary": "Protecting 14 km of nesting beach and releasing 100,000 hatchlings.",
+                "overview": [
+                  "Odisha's coast hosts one of the world's largest olive ridley arribadas, yet nests are threatened by lights, dogs and plastic."
+                ],
+                "goal": 1800000,
+                "raised": 1530000,
+                "supporters": 2190,
+                "milestones": [
+                  {
+                    "label": "Beach patrol teams trained",
+                    "done": true
+                  },
+                  {
+                    "label": "Hatchery constructed",
+                    "done": true
+                  },
+                  {
+                    "label": "100,000 hatchlings target",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "turtle",
+                  "beach",
+                  "wave"
+                ],
+                "stat": {
+                  "value": "100K",
+                  "label": "Hatchlings target"
+                }
+              },
+              {
+                "slug": "ganga-riverbank-cleanup",
+                "title": "Ganga Riverbank Revival",
+                "location": "Uttar Pradesh",
+                "category": "Water",
+                "status": "Ongoing",
+                "image": "/img/river-forest.webp",
+                "summary": "Weekly cleanups, native buffer planting and waste systems for 40 riverside villages.",
+                "overview": [
+                  "Plastic and household waste choke the riverbanks. Cleanups alone are not enough — waste systems must change."
+                ],
+                "goal": 2600000,
+                "raised": 1170000,
+                "supporters": 2870,
+                "milestones": [
+                  {
+                    "label": "Baseline waste audit",
+                    "done": true
+                  },
+                  {
+                    "label": "10 villages with waste systems",
+                    "done": true
+                  },
+                  {
+                    "label": "40 villages covered",
+                    "done": false
+                  },
+                  {
+                    "label": "Riparian buffer planting",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "river-forest",
+                  "beach-cleanup",
+                  "waterfall"
+                ],
+                "stat": {
+                  "value": "40",
+                  "label": "Villages covered"
+                }
+              },
+              {
+                "slug": "solar-villages-rajasthan",
+                "title": "Solar Villages of Rajasthan",
+                "location": "Rajasthan",
+                "category": "Energy",
+                "status": "Ongoing",
+                "image": "/img/solar-aerial.webp",
+                "summary": "Village-owned solar micro-grids powering homes, schools and farm pumps.",
+                "overview": [
+                  "Remote desert villages remain off-grid, relying on kerosene and firewood."
+                ],
+                "goal": 3000000,
+                "raised": 2480000,
+                "supporters": 1650,
+                "milestones": [
+                  {
+                    "label": "20 villages electrified",
+                    "done": true
+                  },
+                  {
+                    "label": "Technician training",
+                    "done": true
+                  },
+                  {
+                    "label": "Solar pumps pilot",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "solar-aerial",
+                  "solar-field",
+                  "wind-sunset"
+                ],
+                "stat": {
+                  "value": "38",
+                  "label": "Villages powered"
+                }
+              },
+              {
+                "slug": "western-ghats-leopard-watch",
+                "title": "Western Ghats Leopard Watch",
+                "location": "Maharashtra",
+                "category": "Wildlife",
+                "status": "Ongoing",
+                "image": "/img/ref-leopard-tree.webp",
+                "summary": "Camera-trap science and predator-proof corrals across 120 villages.",
+                "overview": [
+                  "Western Ghats leopards live closer to people than almost anywhere. Understanding their movement is the first step to coexistence."
+                ],
+                "goal": 2200000,
+                "raised": 1890000,
+                "supporters": 2410,
+                "milestones": [
+                  {
+                    "label": "300 camera traps deployed",
+                    "done": true
+                  },
+                  {
+                    "label": "1,000 corrals built",
+                    "done": true
+                  },
+                  {
+                    "label": "Response team expansion",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "ref-leopard-tree",
+                  "ref-tiger",
+                  "fox"
+                ],
+                "stat": {
+                  "value": "120",
+                  "label": "Villages protected"
+                }
+              },
+              {
+                "slug": "coral-garden-lakshadweep",
+                "title": "Coral Garden Lakshadweep",
+                "location": "Lakshadweep",
+                "category": "Oceans",
+                "status": "Planned",
+                "image": "/img/coral.webp",
+                "summary": "Growing heat-resistant corals and training island divers as reef guardians.",
+                "overview": [
+                  "Marine heatwaves have bleached large parts of the reef. Resilient coral fragments offer a chance at recovery."
+                ],
+                "goal": 2800000,
+                "raised": 640000,
+                "supporters": 760,
+                "milestones": [
+                  {
+                    "label": "Reef baseline survey",
+                    "done": true
+                  },
+                  {
+                    "label": "Coral nursery setup",
+                    "done": false
+                  },
+                  {
+                    "label": "Diver training",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "coral",
+                  "reef",
+                  "diver"
+                ],
+                "stat": {
+                  "value": "5 ha",
+                  "label": "Reef to restore"
+                }
+              },
+              {
+                "slug": "zero-waste-schools-delhi",
+                "title": "Zero Waste Schools of Delhi",
+                "location": "Delhi NCR",
+                "category": "Waste",
+                "status": "Ongoing",
+                "image": "/img/compost-bins.webp",
+                "summary": "Segregation, composting and plastic-free campuses in 200 schools.",
+                "overview": [
+                  "Schools generate tonnes of waste each week and shape habits for life."
+                ],
+                "goal": 1200000,
+                "raised": 980000,
+                "supporters": 1930,
+                "milestones": [
+                  {
+                    "label": "100 schools covered",
+                    "done": true
+                  },
+                  {
+                    "label": "200 schools covered",
+                    "done": false
+                  },
+                  {
+                    "label": "Student leader network",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "compost-bins",
+                  "bins",
+                  "kids"
+                ],
+                "stat": {
+                  "value": "200",
+                  "label": "Schools targeted"
+                }
+              },
+              {
+                "slug": "aravalli-green-wall",
+                "title": "Aravalli Green Wall",
+                "location": "Rajasthan & Haryana",
+                "category": "Forests",
+                "status": "Ongoing",
+                "image": "/img/green-hills.webp",
+                "summary": "Native thorn-forest restoration to hold back desertification along the Aravalli ridge.",
+                "overview": [
+                  "The Aravalli range is the last green barrier between the Thar desert and the Indo-Gangetic plain, but mining and grazing have stripped large stretches bare.",
+                  "We plant drought-hardy native species with local herders, fence young saplings and set up water-harvesting pits that keep them alive through dry summers."
+                ],
+                "goal": 3200000,
+                "raised": 1980000,
+                "supporters": 3150,
+                "milestones": [
+                  {
+                    "label": "Site survey & community pacts",
+                    "done": true
+                  },
+                  {
+                    "label": "Nursery of 12 native species",
+                    "done": true
+                  },
+                  {
+                    "label": "First 15,000 saplings planted",
+                    "done": true
+                  },
+                  {
+                    "label": "Water-harvesting pits dug",
+                    "done": false
+                  },
+                  {
+                    "label": "40,000 saplings thriving",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "green-hills",
+                  "seedlings",
+                  "hands-plant"
+                ],
+                "stat": {
+                  "value": "40,000",
+                  "label": "Trees planned"
+                }
+              },
+              {
+                "slug": "western-ghats-shola-revival",
+                "title": "Western Ghats Shola Revival",
+                "location": "Kerala",
+                "category": "Forests",
+                "status": "Ongoing",
+                "image": "/img/forest-mist.webp",
+                "summary": "Rebuilding mist-fed shola forests and grasslands that feed the rivers of the south.",
+                "overview": [
+                  "Shola forests act like sponges, capturing monsoon mist and releasing it slowly into streams. Invasive plantations have replaced many of them.",
+                  "Teams remove invasive wattle and eucalyptus, then replant native shola species raised in village nurseries."
+                ],
+                "goal": 2600000,
+                "raised": 1420000,
+                "supporters": 2380,
+                "milestones": [
+                  {
+                    "label": "Invasive species mapped",
+                    "done": true
+                  },
+                  {
+                    "label": "Village nurseries running",
+                    "done": true
+                  },
+                  {
+                    "label": "300 hectares cleared",
+                    "done": false
+                  },
+                  {
+                    "label": "Native replanting complete",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "forest-mist",
+                  "ferns",
+                  "forest-bridge"
+                ],
+                "stat": {
+                  "value": "300 ha",
+                  "label": "Targeted for revival"
+                }
+              },
+              {
+                "slug": "assam-elephant-corridor",
+                "title": "Assam Elephant Corridor",
+                "location": "Assam",
+                "category": "Wildlife",
+                "status": "Ongoing",
+                "image": "/img/elephant.webp",
+                "summary": "Securing a safe passage for wild elephants between two fragmented forest reserves.",
+                "overview": [
+                  "Elephants walk hundreds of kilometres each year, but roads, tea estates and villages now block their ancient routes, causing deadly conflict.",
+                  "We work with villagers to lease key corridor land, build early-warning systems and replace crop-raiding with elephant-safe livelihoods such as chilli and lemon farming."
+                ],
+                "goal": 4800000,
+                "raised": 3010000,
+                "supporters": 4620,
+                "milestones": [
+                  {
+                    "label": "Corridor mapped with GPS collars",
+                    "done": true
+                  },
+                  {
+                    "label": "12 villages sign agreements",
+                    "done": true
+                  },
+                  {
+                    "label": "Early-warning towers installed",
+                    "done": false
+                  },
+                  {
+                    "label": "Corridor legally notified",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "elephant",
+                  "hd-elephants-river",
+                  "jungle"
+                ],
+                "stat": {
+                  "value": "38 km",
+                  "label": "Corridor length"
+                }
+              },
+              {
+                "slug": "wetland-bird-haven",
+                "title": "Wetland Bird Haven",
+                "location": "Rajasthan",
+                "category": "Wildlife",
+                "status": "Ongoing",
+                "image": "/img/kingfisher.webp",
+                "summary": "Restoring wetlands that host thousands of resident and migratory birds each winter.",
+                "overview": [
+                  "Shrinking wetlands are driving migratory birds away from their traditional stopovers.",
+                  "We desilt channels, plant native reeds, install nesting platforms and train local youth as bird guides, turning conservation into a livelihood."
+                ],
+                "goal": 1700000,
+                "raised": 940000,
+                "supporters": 1760,
+                "milestones": [
+                  {
+                    "label": "Baseline bird count completed",
+                    "done": true
+                  },
+                  {
+                    "label": "Channels desilted",
+                    "done": true
+                  },
+                  {
+                    "label": "Nesting platforms installed",
+                    "done": false
+                  },
+                  {
+                    "label": "Guide training batch of 30",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "kingfisher",
+                  "kingfisher2",
+                  "lake-dock"
+                ],
+                "stat": {
+                  "value": "180",
+                  "label": "Bird species recorded"
+                }
+              },
+              {
+                "slug": "himalayan-spring-revival",
+                "title": "Himalayan Spring Revival",
+                "location": "Uttarakhand",
+                "category": "Water",
+                "status": "Ongoing",
+                "image": "/img/hd-waterfall.webp",
+                "summary": "Reviving drying mountain springs through recharge trenches and community water councils.",
+                "overview": [
+                  "Nearly half of Himalayan springs are drying up, forcing women to walk hours for water.",
+                  "Hydro-geologists and villagers map each spring-shed, dig recharge trenches and plant water-loving native trees on the recharge zone."
+                ],
+                "goal": 2100000,
+                "raised": 1530000,
+                "supporters": 2940,
+                "milestones": [
+                  {
+                    "label": "60 springs mapped",
+                    "done": true
+                  },
+                  {
+                    "label": "Recharge trenches dug",
+                    "done": true
+                  },
+                  {
+                    "label": "Village water councils formed",
+                    "done": true
+                  },
+                  {
+                    "label": "All 60 springs flowing year-round",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "hd-waterfall",
+                  "waterfall",
+                  "river-forest"
+                ],
+                "stat": {
+                  "value": "60",
+                  "label": "Springs being revived"
+                }
+              },
+              {
+                "slug": "stepwell-lake-restoration",
+                "title": "Village Lakes & Stepwell Restoration",
+                "location": "Rajasthan",
+                "category": "Water",
+                "status": "Planned",
+                "image": "/img/lake-dock.webp",
+                "summary": "Desilting traditional ponds and stepwells to bring back reliable village water.",
+                "overview": [
+                  "Traditional water bodies were once the lifeline of arid villages, but most are choked with silt and plastic.",
+                  "We desilt, rebuild stone edges and train village committees to manage the water fairly, so every family has drinking water in summer."
+                ],
+                "goal": 1500000,
+                "raised": 560000,
+                "supporters": 1120,
+                "milestones": [
+                  {
+                    "label": "Water bodies identified",
+                    "done": true
+                  },
+                  {
+                    "label": "Committees formed",
+                    "done": false
+                  },
+                  {
+                    "label": "Desilting begins",
+                    "done": false
+                  },
+                  {
+                    "label": "Handover to villages",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "lake-dock",
+                  "lake-boat",
+                  "hd-lake-boat"
+                ],
+                "stat": {
+                  "value": "24",
+                  "label": "Water bodies to restore"
+                }
+              },
+              {
+                "slug": "solar-irrigation-maharashtra",
+                "title": "Solar Irrigation for Small Farmers",
+                "location": "Maharashtra",
+                "category": "Energy",
+                "status": "Ongoing",
+                "image": "/img/solar-field.webp",
+                "summary": "Replacing diesel pumps with solar-powered irrigation for smallholder farmers.",
+                "overview": [
+                  "Diesel pumps are costly, noisy and polluting. For small farmers, a day without fuel can mean a lost crop.",
+                  "We install shared solar pumps with farmer cooperatives, cutting costs and carbon while doubling irrigated land."
+                ],
+                "goal": 2900000,
+                "raised": 1740000,
+                "supporters": 2050,
+                "milestones": [
+                  {
+                    "label": "Cooperatives selected",
+                    "done": true
+                  },
+                  {
+                    "label": "First 40 pumps installed",
+                    "done": true
+                  },
+                  {
+                    "label": "Training for local technicians",
+                    "done": false
+                  },
+                  {
+                    "label": "120 pumps running",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "solar-field",
+                  "solar-aerial",
+                  "farmer"
+                ],
+                "stat": {
+                  "value": "120",
+                  "label": "Solar pumps planned"
+                }
+              },
+              {
+                "slug": "coastal-wind-microgrid",
+                "title": "Coastal Wind Microgrid",
+                "location": "Tamil Nadu",
+                "category": "Energy",
+                "status": "Planned",
+                "image": "/img/wind-sunset.webp",
+                "summary": "A community-owned wind and battery microgrid for fishing hamlets.",
+                "overview": [
+                  "Fishing hamlets on the coast often face long outages and rely on noisy generators.",
+                  "A small wind and battery microgrid, owned by the village, will power cold storage, lights and school computers."
+                ],
+                "goal": 3600000,
+                "raised": 1210000,
+                "supporters": 1380,
+                "milestones": [
+                  {
+                    "label": "Wind survey complete",
+                    "done": true
+                  },
+                  {
+                    "label": "Community ownership model agreed",
+                    "done": false
+                  },
+                  {
+                    "label": "Turbines & batteries installed",
+                    "done": false
+                  },
+                  {
+                    "label": "Cold storage online",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "wind-sunset",
+                  "solar-aerial",
+                  "wave"
+                ],
+                "stat": {
+                  "value": "6",
+                  "label": "Hamlets to be powered"
+                }
+              },
+              {
+                "slug": "beach-cleanup-brigade",
+                "title": "Beach Cleanup Brigade",
+                "location": "Goa & Mumbai",
+                "category": "Waste",
+                "status": "Ongoing",
+                "image": "/img/beach-cleanup.webp",
+                "summary": "Weekly volunteer-led beach cleanups with plastic sorting and recycling partnerships.",
+                "overview": [
+                  "Tonnes of plastic wash up on our beaches every monsoon, harming turtles, birds and fishing livelihoods.",
+                  "Trained volunteer brigades clean, sort and weigh every piece of waste, sending recyclables to partner plants and sharing data with city authorities."
+                ],
+                "goal": 900000,
+                "raised": 640000,
+                "supporters": 3870,
+                "milestones": [
+                  {
+                    "label": "10 beaches adopted",
+                    "done": true
+                  },
+                  {
+                    "label": "Sorting stations built",
+                    "done": true
+                  },
+                  {
+                    "label": "Recycling partnership signed",
+                    "done": true
+                  },
+                  {
+                    "label": "Plastic-free beach certification",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "beach-cleanup",
+                  "beach",
+                  "sorting"
+                ],
+                "stat": {
+                  "value": "180 t",
+                  "label": "Plastic removed"
+                }
+              },
+              {
+                "slug": "community-composting-hubs",
+                "title": "Community Composting Hubs",
+                "location": "Bengaluru",
+                "category": "Waste",
+                "status": "Ongoing",
+                "image": "/img/soil.webp",
+                "summary": "Neighbourhood composting hubs that turn wet waste into rich soil for city farms.",
+                "overview": [
+                  "Wet kitchen waste makes up half of city garbage and fills landfills with methane.",
+                  "Our hubs collect segregated food waste, compost it locally and return the soil to community gardens, creating clean jobs along the way."
+                ],
+                "goal": 1300000,
+                "raised": 820000,
+                "supporters": 1640,
+                "milestones": [
+                  {
+                    "label": "8 hubs built",
+                    "done": true
+                  },
+                  {
+                    "label": "Waste pickers trained and employed",
+                    "done": true
+                  },
+                  {
+                    "label": "20 hubs operational",
+                    "done": false
+                  },
+                  {
+                    "label": "Compost sold to city farms",
+                    "done": false
+                  }
+                ],
+                "gallery": [
+                  "soil",
+                  "compost-bins",
+                  "bins"
+                ],
+                "stat": {
+                  "value": "12 t",
+                  "label": "Waste composted / day"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Campaigns": {
+        "variants": {
+          "EnvironmentCampaigns1": {
+            "eyebrow": "Campaigns",
+            "title": "Movements that need your voice and your hands",
+            "highlight": "voice",
+            "description": "Join thousands of supporters pushing towards a shared goal.",
+            "labels": {
+              "raised": "raised",
+              "supporters": "supporters",
+              "daysLeft": "days left",
+              "join": "Join campaign"
+            },
+            "items": [
+              {
+                "title": "10 Million Trees by 2030",
+                "icon": "TreePine",
+                "image": "/img/forest-sun.webp",
+                "text": "Help us grow ten million native, GPS-verified trees across India's most degraded landscapes.",
+                "raised": 6800000,
+                "goal": 10000000,
+                "supporters": 18420,
+                "daysLeft": 214
+              },
+              {
+                "title": "Plastic-Free Coasts",
+                "icon": "Waves",
+                "image": "/img/plastic-waste.webp",
+                "text": "Remove and prevent 5,000 tonnes of plastic from beaches and rivers with local waste systems.",
+                "raised": 2150000,
+                "goal": 5000000,
+                "supporters": 7340,
+                "daysLeft": 128
+              },
+              {
+                "title": "Save the Leopard Corridor",
+                "icon": "PawPrint",
+                "image": "/img/ref-leopard-tree.webp",
+                "text": "Secure 20 wildlife corridors and fund 2,000 predator-proof corrals for rural families.",
+                "raised": 3270000,
+                "goal": 4500000,
+                "supporters": 9210,
+                "daysLeft": 76
+              },
+              {
+                "title": "Light Up 100 Villages",
+                "icon": "Sun",
+                "image": "/img/solar-aerial.webp",
+                "text": "Bring clean solar energy to 100 off-grid villages through women-led micro-grids.",
+                "raised": 1340000,
+                "goal": 6000000,
+                "supporters": 3120,
+                "daysLeft": 301
+              }
+            ]
+          }
+        }
+      },
+      "Events": {
+        "variants": {
+          "EnvironmentEvents1": {
+            "eyebrow": "Upcoming events",
+            "title": "Get your hands dirty with us",
+            "highlight": "hands dirty",
+            "description": "Plantation drives, guided walks and workshops open to everyone.",
+            "labels": {
+              "register": "Register",
+              "seats": "seats left",
+              "free": "Free entry"
+            },
+            "items": [
+              {
+                "title": "Republic Day Plantation Drive",
+                "date": "2027-01-26",
+                "location": "Rajaji Foothills, Dehradun",
+                "category": "Plantation",
+                "image": "/img/seedlings.webp",
+                "text": "Plant 2,000 native saplings with local families and enjoy a forest breakfast.",
+                "seats": 120
+              },
+              {
+                "title": "World Wetlands Day Birdwalk",
+                "date": "2027-02-02",
+                "location": "Okhla Bird Sanctuary, Delhi",
+                "category": "Walk",
+                "image": "/img/ref-birds.webp",
+                "text": "Guided walk with ornithologists to learn about migratory birds.",
+                "seats": 40
+              },
+              {
+                "title": "Mangrove Planting Weekend",
+                "date": "2027-02-20",
+                "location": "Sundarbans, West Bengal",
+                "category": "Plantation",
+                "image": "/img/coast-aerial.webp",
+                "text": "Plant mangroves alongside fishing communities. Boat transfer included.",
+                "seats": 60
+              },
+              {
+                "title": "World Water Day River Cleanup",
+                "date": "2027-03-22",
+                "location": "Ganga Ghat, Haridwar",
+                "category": "Cleanup",
+                "image": "/img/beach-cleanup.webp",
+                "text": "Join 500 volunteers for our biggest annual riverbank cleanup.",
+                "seats": 500
+              },
+              {
+                "title": "Wildlife Photography Workshop",
+                "date": "2027-04-10",
+                "location": "Bhimashankar, Maharashtra",
+                "category": "Workshop",
+                "image": "/img/ref-tiger-log.webp",
+                "text": "Learn ethical wildlife photography from experts, with proceeds funding conservation.",
+                "seats": 25
+              },
+              {
+                "title": "Earth Day Festival",
+                "date": "2027-04-22",
+                "location": "Lodhi Garden, Delhi",
+                "category": "Festival",
+                "image": "/img/ref-pink-tree.webp",
+                "text": "Music, talks, seed swaps and sustainable markets — a day for the whole family.",
+                "seats": 2000
+              }
+            ]
+          }
+        }
+      },
+      "Donate": {
+        "variants": {
+          "EnvironmentDonate1": {
+            "eyebrow": "Make a difference",
+            "title": "Your gift becomes a living thing",
+            "highlight": "living",
+            "text": "Choose how you want to help. Every donation is geo-tracked, audited and 80G eligible.",
+            "image": "/img/ref-bubble.webp",
+            "frequencies": [
+              {
+                "key": "once",
+                "label": "One-time"
+              },
+              {
+                "key": "monthly",
+                "label": "Monthly"
+              }
+            ],
+            "amounts": [
+              {
+                "value": 150,
+                "impact": "Plants 1 native tree and tracks it for 3 years"
+              },
+              {
+                "value": 750,
+                "impact": "Plants 5 trees in a restored corridor"
+              },
+              {
+                "value": 1500,
+                "impact": "Funds a predator-proof corral for a family"
+              },
+              {
+                "value": 3000,
+                "impact": "Cleans one kilometre of riverbank"
+              },
+              {
+                "value": 7500,
+                "impact": "Provides solar light to 5 homes"
+              }
+            ],
+            "customLabel": "Or enter your own amount",
+            "currency": "₹",
+            "fields": {
+              "name": "Full name",
+              "email": "Email address",
+              "phone": "Phone number (optional)",
+              "pan": "PAN (for 80G receipt)"
+            },
+            "submit": "Donate securely",
+            "secureNote": "Secure demo checkout — no payment is processed in this preview.",
+            "allocation": [
+              {
+                "label": "Field programs",
+                "pct": 88,
+                "color": "#7ccf5b"
+              },
+              {
+                "label": "Fundraising",
+                "pct": 7,
+                "color": "#d9784a"
+              },
+              {
+                "label": "Administration",
+                "pct": 5,
+                "color": "#e9d8a6"
+              }
+            ],
+            "whyGive": [
+              {
+                "icon": "MapPin",
+                "title": "Track your tree",
+                "text": "Get a GPS pin and photo updates."
+              },
+              {
+                "icon": "BadgeCheck",
+                "title": "80G tax benefit",
+                "text": "Instant receipt by email."
+              },
+              {
+                "icon": "Lock",
+                "title": "Safe & secure",
+                "text": "Your details are never shared."
+              },
+              {
+                "icon": "BarChart3",
+                "title": "Public audits",
+                "text": "See every rupee accounted for."
+              }
+            ]
+          }
+        }
+      },
+      "Volunteer": {
+        "variants": {
+          "EnvironmentVolunteer1": {
+            "eyebrow": "Volunteer",
+            "title": "Give your hands, your skills, your weekends",
+            "highlight": "hands",
+            "text": "Join 85,000 volunteers across India.",
+            "image": "/img/ref-planting.webp",
+            "roles": [
+              {
+                "icon": "Shovel",
+                "title": "Field planter",
+                "text": "Join plantation and cleanup drives near your city.",
+                "commitment": "Weekends",
+                "image": "/img/seedlings.webp"
+              },
+              {
+                "icon": "Camera",
+                "title": "Storyteller",
+                "text": "Photograph, film or write stories from the field.",
+                "commitment": "Flexible",
+                "image": "/img/kingfisher.webp"
+              },
+              {
+                "icon": "Code",
+                "title": "Tech for nature",
+                "text": "Help with data, maps and our tree-tracking platform.",
+                "commitment": "Remote",
+                "image": "/img/solar-aerial.webp"
+              },
+              {
+                "icon": "GraduationCap",
+                "title": "Eco mentor",
+                "text": "Run nature clubs and workshops in local schools.",
+                "commitment": "Monthly",
+                "image": "/img/kids.webp"
+              },
+              {
+                "icon": "Megaphone",
+                "title": "Campaign champion",
+                "text": "Rally friends, colleagues and neighbours.",
+                "commitment": "Flexible",
+                "image": "/img/wind-sunset.webp"
+              },
+              {
+                "icon": "HeartHandshake",
+                "title": "Corporate volunteer",
+                "text": "Bring your team for a day of impact.",
+                "commitment": "Per event",
+                "image": "/img/hiker.webp"
+              }
+            ],
+            "benefits": [
+              "Training and field safety briefing",
+              "Certificate of service",
+              "A community of like-minded people",
+              "Opportunity to join our fellowship"
+            ],
+            "form": {
+              "title": "Apply to volunteer",
+              "fields": {
+                "name": "Full name",
+                "email": "Email address",
+                "phone": "Phone number",
+                "city": "City",
+                "interest": "Area of interest",
+                "availability": "Availability",
+                "message": "Tell us about yourself"
+              },
+              "interests": [
+                "Plantation drives",
+                "River & beach cleanups",
+                "Wildlife monitoring",
+                "Education & mentoring",
+                "Storytelling & media",
+                "Tech & data",
+                "Fundraising"
+              ],
+              "availabilities": [
+                "Weekends",
+                "Weekdays",
+                "Flexible",
+                "Remote only"
+              ],
+              "submit": "Submit application"
+            }
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "EnvironmentGallery1": {
+            "eyebrow": "Gallery",
+            "title": "Nature through our lens",
+            "highlight": "lens",
+            "description": "A glimpse of the landscapes, species and people we work with.",
+            "categories": [
+              "All",
+              "Forests",
+              "Wildlife",
+              "Oceans",
+              "People",
+              "Energy"
+            ],
+            "items": [
+              {
+                "image": "/img/forest-sun.webp",
+                "title": "Sunlit corridor",
+                "category": "Forests",
+                "size": "tall"
+              },
+              {
+                "image": "/img/leopard.webp",
+                "title": "Leopard at rest",
+                "category": "Wildlife",
+                "size": "wide"
+              },
+              {
+                "image": "/img/turtle.webp",
+                "title": "Olive ridley",
+                "category": "Oceans",
+                "size": "normal"
+              },
+              {
+                "image": "/img/volunteer.webp",
+                "title": "Volunteer day",
+                "category": "People",
+                "size": "tall"
+              },
+              {
+                "image": "/img/solar-aerial.webp",
+                "title": "Solar fields",
+                "category": "Energy",
+                "size": "wide"
+              },
+              {
+                "image": "/img/kingfisher.webp",
+                "title": "Kingfisher",
+                "category": "Wildlife",
+                "size": "normal"
+              },
+              {
+                "image": "/img/forest-mist.webp",
+                "title": "Morning mist",
+                "category": "Forests",
+                "size": "wide"
+              },
+              {
+                "image": "/img/reef.webp",
+                "title": "Coral garden",
+                "category": "Oceans",
+                "size": "tall"
+              },
+              {
+                "image": "/img/panda.webp",
+                "title": "Bamboo feast",
+                "category": "Wildlife",
+                "size": "normal"
+              },
+              {
+                "image": "/img/farmer.webp",
+                "title": "Rice terraces",
+                "category": "People",
+                "size": "wide"
+              },
+              {
+                "image": "/img/wind-sunset.webp",
+                "title": "Wind at dusk",
+                "category": "Energy",
+                "size": "normal"
+              },
+              {
+                "image": "/img/waterfall.webp",
+                "title": "Hidden falls",
+                "category": "Forests",
+                "size": "tall"
+              },
+              {
+                "image": "/img/elephant.webp",
+                "title": "Gentle giant",
+                "category": "Wildlife",
+                "size": "normal"
+              },
+              {
+                "image": "/img/kids.webp",
+                "title": "Young conservationists",
+                "category": "People",
+                "size": "wide"
+              },
+              {
+                "image": "/img/diver.webp",
+                "title": "Reef surveyors",
+                "category": "Oceans",
+                "size": "tall"
+              },
+              {
+                "image": "/img/fox.webp",
+                "title": "Winter fox",
+                "category": "Wildlife",
+                "size": "normal"
+              },
+              {
+                "image": "/img/ref-tiger.webp",
+                "title": "Bengal tiger",
+                "category": "Wildlife",
+                "size": "wide"
+              },
+              {
+                "image": "/img/ref-birds.webp",
+                "title": "Wetland take-off",
+                "category": "Wildlife",
+                "size": "wide"
+              },
+              {
+                "image": "/img/ref-canopy.webp",
+                "title": "Under the canopy",
+                "category": "Forests",
+                "size": "normal"
+              },
+              {
+                "image": "/img/ref-planting.webp",
+                "title": "Family plantation",
+                "category": "People",
+                "size": "wide"
+              },
+              {
+                "image": "/img/ref-wetland-art.webp",
+                "title": "Wetland dawn",
+                "category": "Forests",
+                "size": "tall"
+              },
+              {
+                "image": "/img/ref-leopard-tree.webp",
+                "title": "Leopard on watch",
+                "category": "Wildlife",
+                "size": "wide"
+              },
+              {
+                "image": "/img/ref-globe-animals.webp",
+                "title": "One living planet",
+                "category": "Wildlife",
+                "size": "tall"
+              },
+              {
+                "image": "/img/ref-hill-tree.webp",
+                "title": "Lone tree",
+                "category": "Forests",
+                "size": "wide"
+              },
+              {
+                "image": "/img/ref-bubble.webp",
+                "title": "A world in a drop",
+                "category": "Forests",
+                "size": "normal"
+              },
+              {
+                "image": "/img/ref-silhouettes.webp",
+                "title": "Wild silhouettes",
+                "category": "Wildlife",
+                "size": "wide"
+              },
+              {
+                "image": "/img/ref-diorama.webp",
+                "title": "Save our environment",
+                "category": "People",
+                "size": "tall"
+              },
+              {
+                "image": "/img/ref-globe-hand.webp",
+                "title": "Hold the world",
+                "category": "People",
+                "size": "tall"
+              },
+              {
+                "image": "/img/ref-misty-valley.webp",
+                "title": "Misty valley",
+                "category": "Forests",
+                "size": "tall"
+              },
+              {
+                "image": "/img/ref-autumn-path.webp",
+                "title": "Autumn trail",
+                "category": "Forests",
+                "size": "wide"
+              },
+              {
+                "image": "/img/ref-lake-mirror.webp",
+                "title": "Mirror lake",
+                "category": "Forests",
+                "size": "tall"
+              },
+              {
+                "image": "/img/ref-sunset-hills.webp",
+                "title": "Golden hour hills",
+                "category": "Forests",
+                "size": "tall"
+              },
+              {
+                "image": "/img/ref-pink-tree.webp",
+                "title": "Blossom light",
+                "category": "Forests",
+                "size": "tall"
+              }
+            ]
+          }
+        }
+      },
+      "Impact": {
+        "variants": {
+          "EnvironmentImpact1": {
+            "eyebrow": "Impact report",
+            "title": "Numbers we are proud of — and accountable for",
+            "highlight": "accountable",
+            "description": "Verified by independent auditors. Updated every quarter.",
+            "headline": [
+              {
+                "icon": "TreePine",
+                "value": 1.2,
+                "decimals": 1,
+                "suffix": "M+",
+                "label": "Trees planted"
+              },
+              {
+                "icon": "Cloud",
+                "value": 52,
+                "suffix": "K t",
+                "label": "CO₂ captured / year"
+              },
+              {
+                "icon": "PawPrint",
+                "value": 48,
+                "suffix": "",
+                "label": "Habitats protected"
+              },
+              {
+                "icon": "Droplets",
+                "value": 214,
+                "suffix": "",
+                "label": "Water bodies revived"
+              },
+              {
+                "icon": "Users",
+                "value": 320,
+                "suffix": "+",
+                "label": "Villages empowered"
+              },
+              {
+                "icon": "Sun",
+                "value": 38,
+                "suffix": "",
+                "label": "Villages electrified"
+              }
+            ],
+            "yearly": {
+              "title": "Trees planted each year",
+              "unit": "thousand",
+              "series": [
+                {
+                  "year": "2019",
+                  "value": 80
+                },
+                {
+                  "year": "2020",
+                  "value": 120
+                },
+                {
+                  "year": "2021",
+                  "value": 190
+                },
+                {
+                  "year": "2022",
+                  "value": 240
+                },
+                {
+                  "year": "2023",
+                  "value": 290
+                },
+                {
+                  "year": "2024",
+                  "value": 340
+                },
+                {
+                  "year": "2025",
+                  "value": 410
+                }
+              ]
+            },
+            "allocationTitle": "Where every rupee goes",
+            "sdgTitle": "Aligned with the UN Sustainable Development Goals",
+            "sdgs": [
+              {
+                "num": 6,
+                "title": "Clean Water",
+                "color": "#26bde2"
+              },
+              {
+                "num": 7,
+                "title": "Clean Energy",
+                "color": "#fcc30b"
+              },
+              {
+                "num": 13,
+                "title": "Climate Action",
+                "color": "#3f7e44"
+              },
+              {
+                "num": 14,
+                "title": "Life Below Water",
+                "color": "#0a97d9"
+              },
+              {
+                "num": 15,
+                "title": "Life on Land",
+                "color": "#56c02b"
+              }
+            ],
+            "reportsTitle": "Annual reports",
+            "reports": [
+              {
+                "title": "Annual Impact Report",
+                "year": "2025",
+                "size": "4.2 MB"
+              },
+              {
+                "title": "Audited Financial Statements",
+                "year": "2025",
+                "size": "1.8 MB"
+              },
+              {
+                "title": "Annual Impact Report",
+                "year": "2024",
+                "size": "3.9 MB"
+              },
+              {
+                "title": "Biodiversity Monitoring Report",
+                "year": "2024",
+                "size": "6.1 MB"
+              }
+            ]
+          }
+        }
+      },
+      "PrivacyPolicy": {
+        "variants": {
+          "EnvironmentPrivacyPolicy1": {
+            "updated": "December 1, 2026",
+            "intro": "GreenRoots Foundation respects your privacy. This policy explains what we collect, how we use it and the choices you have.",
+            "sections": [
+              {
+                "title": "Information we collect",
+                "paragraphs": [
+                  "We collect information you give us directly, such as your name, email, phone number and donation details, when you donate, volunteer, subscribe or contact us."
+                ],
+                "list": [
+                  "Contact details and communication preferences",
+                  "Donation history and PAN for tax receipts",
+                  "Volunteer applications and availability",
+                  "Website usage data through cookies"
+                ]
+              },
+              {
+                "title": "How we use your information",
+                "paragraphs": [
+                  "We use your information to process donations, issue receipts, keep you updated about our work and improve our website and programs."
+                ]
+              },
+              {
+                "title": "Sharing your information",
+                "paragraphs": [
+                  "We never sell your data. We share limited information with payment processors, auditors and service providers who are contractually bound to protect it, or when required by law."
+                ]
+              },
+              {
+                "title": "Cookies",
+                "paragraphs": [
+                  "We use cookies to understand how our site is used. You can disable cookies in your browser settings, though some features may not work properly."
+                ]
+              },
+              {
+                "title": "Data security",
+                "paragraphs": [
+                  "We use industry-standard safeguards to protect your information. No system is perfectly secure, but we continually review and improve our practices."
+                ]
+              },
+              {
+                "title": "Your rights",
+                "paragraphs": [
+                  "You may request access, correction or deletion of your personal data, or opt out of communications at any time by writing to info@xyz.com."
+                ]
+              },
+              {
+                "title": "Contact us",
+                "paragraphs": [
+                  "For privacy questions, contact our Data Officer at info@xyz.com or at 100 Main Street, Suite 200, Austin, TX 78701, USA."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Terms": {
+        "variants": {
+          "EnvironmentTerms1": {
+            "updated": "December 1, 2026",
+            "intro": "By using this website you agree to the following terms. Please read them carefully.",
+            "sections": [
+              {
+                "title": "Use of the website",
+                "paragraphs": [
+                  "You agree to use this website lawfully and not to disrupt its operation or attempt unauthorised access to any part of it."
+                ]
+              },
+              {
+                "title": "Donations",
+                "paragraphs": [
+                  "All donations are voluntary and, once made, are non-refundable except in cases of processing errors. Funds may be allocated to the program of greatest need unless a specific project is designated and fully funded."
+                ]
+              },
+              {
+                "title": "Intellectual property",
+                "paragraphs": [
+                  "All text, images, logos and graphics on this site belong to GreenRoots Foundation or its licensors. You may not reuse them without written permission."
+                ]
+              },
+              {
+                "title": "Volunteer & event participation",
+                "paragraphs": [
+                  "Participants in field events must follow safety guidelines and the instructions of our staff. GreenRoots reserves the right to cancel or reschedule events due to weather or safety."
+                ]
+              },
+              {
+                "title": "Third-party links",
+                "paragraphs": [
+                  "Our site may link to external websites. We are not responsible for their content or privacy practices."
+                ]
+              },
+              {
+                "title": "Changes to terms",
+                "paragraphs": [
+                  "We may update these terms from time to time. Continued use of the website means you accept the revised terms."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Disclaimer": {
+        "variants": {
+          "EnvironmentDisclaimer1": {
+            "updated": "December 1, 2026",
+            "intro": "The information on this website is provided in good faith for general purposes only.",
+            "sections": [
+              {
+                "title": "General information",
+                "paragraphs": [
+                  "While we strive for accuracy, we make no warranty about the completeness or reliability of the information, statistics and project data on this site."
+                ]
+              },
+              {
+                "title": "Demonstration content",
+                "paragraphs": [
+                  "Names, awards, partners, registration numbers and some figures in this website are illustrative placeholders and should be replaced with verified information before public use."
+                ]
+              },
+              {
+                "title": "Environmental outcomes",
+                "paragraphs": [
+                  "Conservation outcomes depend on weather, ecology and community factors. Targets are goals, not guarantees."
+                ]
+              },
+              {
+                "title": "External links",
+                "paragraphs": [
+                  "We are not responsible for any content on websites that we link to."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "SiteChromeContent": {
+        "variants": {
+          "EnvironmentSiteChrome1": {
+            "logo": "/logo.svg",
+            "brandName": "GreenRoots Foundation",
+            "brandShort": "GreenRoots",
+            "metadata": {
+              "title": "GreenRoots Foundation | Environment & Nature Conservation NGO",
+              "description": "GreenRoots Foundation restores forests, protects wildlife, cleans rivers and powers communities with clean energy across India."
+            },
+            "heroDataMissingText": "Hero data not found",
+            "loaderText": "GROWING",
+            "announcement": {
+              "text": "Plant a tree for just ₹150 — and we will send you its GPS location.",
+              "cta": "Plant now",
+              "href": "/donate"
+            },
+            "notFound": {
+              "titleStart": "Lost in the",
+              "titleHighlight": "wilderness",
+              "descriptionLines": [
+                "The trail you followed doesn't lead anywhere — it may have been moved or never existed.",
+                "Let's guide you back to the forest path."
+              ],
+              "homeButtonText": "Back to Home",
+              "homeHref": "/",
+              "servicesPrompt": "Or explore our programs",
+              "servicesHref": "/service"
+            },
+            "header": {
+              "tagline": "Protect • Restore • Regenerate",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "socials": [
+                {
+                  "platform": "Instagram",
+                  "href": "https://www.instagram.com"
+                },
+                {
+                  "platform": "Facebook",
+                  "href": "https://www.facebook.com"
+                },
+                {
+                  "platform": "YouTube",
+                  "href": "https://www.youtube.com"
+                },
+                {
+                  "platform": "LinkedIn",
+                  "href": "https://www.linkedin.com"
+                }
+              ],
+              "navigation": {
+                "items": [
+                  {
+                    "key": "home",
+                    "label": "Home",
+                    "href": "/",
+                    "activePaths": [
+                      "/"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "key": "about",
+                    "label": "About",
+                    "href": "/aboutus",
+                    "activePaths": [
+                      "/aboutus",
+                      "/MissionVision",
+                      "/whyChooseUs",
+                      "/ourTeam",
+                      "/awards",
+                      "/ourPartners"
+                    ],
+                    "children": [
+                      {
+                        "label": "Who We Are",
+                        "href": "/aboutus",
+                        "text": "Our story, people and purpose"
+                      },
+                      {
+                        "label": "Mission & Vision",
+                        "href": "/MissionVision",
+                        "text": "Where we are headed"
+                      },
+                      {
+                        "label": "Why Choose Us",
+                        "href": "/whyChooseUs",
+                        "text": "Transparency you can verify"
+                      },
+                      {
+                        "label": "Our Team",
+                        "href": "/ourTeam",
+                        "text": "Scientists, rangers, storytellers"
+                      },
+                      {
+                        "label": "Awards",
+                        "href": "/awards",
+                        "text": "Recognition for our work"
+                      },
+                      {
+                        "label": "Partners",
+                        "href": "/ourPartners",
+                        "text": "Allies across sectors"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "work",
+                    "label": "What We Do",
+                    "href": "/service",
+                    "activePaths": [
+                      "/service",
+                      "/projects",
+                      "/campaigns",
+                      "/impact",
+                      "/ourProcess"
+                    ],
+                    "children": [
+                      {
+                        "label": "Our Programs",
+                        "href": "/service",
+                        "text": "Eight pillars of conservation"
+                      },
+                      {
+                        "label": "Field Projects",
+                        "href": "/projects",
+                        "text": "Live projects on the ground"
+                      },
+                      {
+                        "label": "Campaigns",
+                        "href": "/campaigns",
+                        "text": "Join a movement"
+                      },
+                      {
+                        "label": "Our Process",
+                        "href": "/ourProcess",
+                        "text": "How every rupee works"
+                      },
+                      {
+                        "label": "Impact Report",
+                        "href": "/impact",
+                        "text": "Numbers, audited"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "involved",
+                    "label": "Get Involved",
+                    "href": "/volunteer",
+                    "activePaths": [
+                      "/volunteer",
+                      "/events",
+                      "/bookVisit",
+                      "/donate"
+                    ],
+                    "children": [
+                      {
+                        "label": "Volunteer",
+                        "href": "/volunteer",
+                        "text": "Give your hands and time"
+                      },
+                      {
+                        "label": "Events",
+                        "href": "/events",
+                        "text": "Drives, walks and workshops"
+                      },
+                      {
+                        "label": "Plan a Field Visit",
+                        "href": "/bookVisit",
+                        "text": "See our work first-hand"
+                      },
+                      {
+                        "label": "Donate",
+                        "href": "/donate",
+                        "text": "Fund a forest, a river, a species"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "stories",
+                    "label": "Stories",
+                    "href": "/blog",
+                    "activePaths": [
+                      "/blog",
+                      "/gallery",
+                      "/testimonials"
+                    ],
+                    "children": [
+                      {
+                        "label": "Blog",
+                        "href": "/blog",
+                        "text": "Field notes and research"
+                      },
+                      {
+                        "label": "Gallery",
+                        "href": "/gallery",
+                        "text": "Nature through our lens"
+                      },
+                      {
+                        "label": "Voices",
+                        "href": "/testimonials",
+                        "text": "What supporters say"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "contact",
+                    "label": "Contact",
+                    "href": "/contact",
+                    "activePaths": [
+                      "/contact"
+                    ],
+                    "children": []
+                  }
+                ],
+                "consultationButton": {
+                  "label": "Donate",
+                  "href": "/donate"
+                },
+                "openMenuLabel": "Open menu",
+                "closeMenuLabel": "Close menu"
+              }
+            },
+            "footer": {
+              "description": "A people-powered conservation NGO restoring forests, protecting wildlife and cleaning water across India since 2009.",
+              "newsletter": {
+                "title": "Field notes, once a month.",
+                "text": "Stories from the forest floor, new projects and ways to help. No spam, ever.",
+                "placeholder": "Your email address",
+                "button": "Subscribe",
+                "success": "Thank you — you are on the list!"
+              },
+              "columns": [
+                {
+                  "title": "Organisation",
+                  "links": [
+                    {
+                      "label": "About Us",
+                      "href": "/aboutus"
+                    },
+                    {
+                      "label": "Mission & Vision",
+                      "href": "/MissionVision"
+                    },
+                    {
+                      "label": "Our Team",
+                      "href": "/ourTeam"
+                    },
+                    {
+                      "label": "Awards",
+                      "href": "/awards"
+                    },
+                    {
+                      "label": "Partners",
+                      "href": "/ourPartners"
+                    }
+                  ]
+                },
+                {
+                  "title": "Our Work",
+                  "links": [
+                    {
+                      "label": "Programs",
+                      "href": "/service"
+                    },
+                    {
+                      "label": "Field Projects",
+                      "href": "/projects"
+                    },
+                    {
+                      "label": "Campaigns",
+                      "href": "/campaigns"
+                    },
+                    {
+                      "label": "Impact Report",
+                      "href": "/impact"
+                    },
+                    {
+                      "label": "Gallery",
+                      "href": "/gallery"
+                    }
+                  ]
+                },
+                {
+                  "title": "Get Involved",
+                  "links": [
+                    {
+                      "label": "Donate",
+                      "href": "/donate"
+                    },
+                    {
+                      "label": "Volunteer",
+                      "href": "/volunteer"
+                    },
+                    {
+                      "label": "Events",
+                      "href": "/events"
+                    },
+                    {
+                      "label": "Plan a Visit",
+                      "href": "/bookVisit"
+                    },
+                    {
+                      "label": "FAQs",
+                      "href": "/faqs"
+                    }
+                  ]
+                }
+              ],
+              "contactTitle": "Reach us",
+              "addressLines": [
+                "GreenRoots Foundation,",
+                "100 Main Street, Suite 200,",
+                "Austin, TX 78701, USA"
+              ],
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "socials": [
+                {
+                  "platform": "Instagram",
+                  "href": "https://www.instagram.com"
+                },
+                {
+                  "platform": "Facebook",
+                  "href": "https://www.facebook.com"
+                },
+                {
+                  "platform": "YouTube",
+                  "href": "https://www.youtube.com"
+                },
+                {
+                  "platform": "LinkedIn",
+                  "href": "https://www.linkedin.com"
+                }
+              ],
+              "legalLinks": [
+                {
+                  "label": "Privacy Policy",
+                  "href": "/privacyPolicy"
+                },
+                {
+                  "label": "Terms & Conditions",
+                  "href": "/termsConditions"
+                },
+                {
+                  "label": "Disclaimer",
+                  "href": "/disclaimer"
+                },
+                {
+                  "label": "Sitemap",
+                  "href": "/sitemap2"
+                }
+              ],
+              "taxNote": "Donations are eligible for 80G tax benefits. Reg. No. 00000/2009 (demo).",
+              "copyright": "© 2026 GreenRoots Foundation. All rights reserved."
+            }
+          }
+        }
+      },
+      "ContactFormContent": {
+        "variants": {
+          "EnvironmentContactForm1": {
+            "eyebrow": "Get in touch",
+            "title": "Let's talk about the planet",
+            "highlight": "planet",
+            "text": "Questions, partnerships or press?",
+            "cards": [
+              {
+                "icon": "Phone",
+                "title": "Call us",
+                "text": "+1 00000 00000",
+                "href": "tel:+10000000000"
+              },
+              {
+                "icon": "Mail",
+                "title": "Email us",
+                "text": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
+              }
+            ],
+            "form": {
+              "fields": {
+                "name": "Your name",
+                "email": "Email address",
+                "phone": "Phone number",
+                "subject": "Subject",
+                "message": "How can we help?"
+              },
+              "subjects": [
+                "General enquiry",
+                "Donation support",
+                "Partnership / CSR",
+                "Media & press",
+                "Volunteering",
+                "Other"
+              ],
+              "submit": "Send message",
+              "errors": {
+                "required": "This field is required",
+                "email": "Enter a valid email address"
+              }
+            }
+          }
+        }
+      },
+      "ContactLocation": {
+        "variants": {
+          "EnvironmentLocation1": {
+            "eyebrow": "Visit us",
+            "title": "Our headquarters",
+            "address": [
+              "GreenRoots Foundation",
+              "100 Main Street, Suite 200",
+              "Austin, TX 78701, USA"
+            ],
+            "note": "Our campus includes a native plant nursery open to visitors on weekends.",
+            "mapEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=-97.76%2C30.255%2C-97.725%2C30.28&layer=mapnik&marker=30.2672%2C-97.7431",
+            "directions": {
+              "label": "Get directions",
+              "href": "https://www.openstreetmap.org/?mlat=30.2672&mlon=-97.7431#map=15/30.2672/-97.7431"
+            }
+          }
+        }
+      },
+      "VisitContent": {
+        "variants": {
+          "EnvironmentVisit1": {
+            "eyebrow": "Field visits",
+            "title": "See the forest you helped grow",
+            "highlight": "helped grow",
+            "text": "Book a guided visit to one of our project sites.",
+            "image": "/img/ref-misty-valley.webp",
+            "perks": [
+              {
+                "icon": "MapPin",
+                "title": "Guided by locals",
+                "text": "Walk with the villagers who guard the land."
+              },
+              {
+                "icon": "Binoculars",
+                "title": "Wildlife spotting",
+                "text": "Learn to read tracks, calls and signs."
+              },
+              {
+                "icon": "Utensils",
+                "title": "Local meals",
+                "text": "Eat with host families and cooperatives."
+              }
+            ],
+            "form": {
+              "fields": {
+                "name": "Full name",
+                "email": "Email address",
+                "phone": "Phone number",
+                "site": "Project site",
+                "date": "Preferred date",
+                "group": "Group size",
+                "message": "Anything we should know?"
+              },
+              "sites": [
+                "Himalayan Forest Corridor, Uttarakhand",
+                "Sundarbans Mangroves, West Bengal",
+                "Olive Ridley Beach, Odisha",
+                "Solar Villages, Rajasthan",
+                "Western Ghats Leopard Watch, Maharashtra"
+              ],
+              "submit": "Request visit"
+            }
+          }
+        }
+      },
+      "ThankYouContent": {
+        "variants": {
+          "EnvironmentThankYou1": {
+            "eyebrow": "Received",
+            "title": "Thank you for growing with us",
+            "highlight": "growing",
+            "text": "Your message has reached our team.",
+            "primary": {
+              "label": "Back to Home",
+              "href": "/"
+            },
+            "secondary": {
+              "label": "Read our stories",
+              "href": "/blog"
+            }
+          }
+        }
+      },
+      "Sitemap": {
+        "variants": {
+          "EnvironmentSitemap1": {
+            "groups": [
+              {
+                "title": "Main",
+                "links": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "About Us",
+                    "href": "/aboutus"
+                  },
+                  {
+                    "label": "Mission & Vision",
+                    "href": "/MissionVision"
+                  },
+                  {
+                    "label": "Why Choose Us",
+                    "href": "/whyChooseUs"
+                  },
+                  {
+                    "label": "Our Team",
+                    "href": "/ourTeam"
+                  },
+                  {
+                    "label": "Awards",
+                    "href": "/awards"
+                  },
+                  {
+                    "label": "Partners",
+                    "href": "/ourPartners"
+                  }
+                ]
+              },
+              {
+                "title": "Our Work",
+                "links": [
+                  {
+                    "label": "Programs",
+                    "href": "/service"
+                  },
+                  {
+                    "label": "Our Process",
+                    "href": "/ourProcess"
+                  },
+                  {
+                    "label": "Field Projects",
+                    "href": "/projects"
+                  },
+                  {
+                    "label": "Campaigns",
+                    "href": "/campaigns"
+                  },
+                  {
+                    "label": "Impact Report",
+                    "href": "/impact"
+                  }
+                ]
+              },
+              {
+                "title": "Get Involved",
+                "links": [
+                  {
+                    "label": "Donate",
+                    "href": "/donate"
+                  },
+                  {
+                    "label": "Volunteer",
+                    "href": "/volunteer"
+                  },
+                  {
+                    "label": "Events",
+                    "href": "/events"
+                  },
+                  {
+                    "label": "Plan a Visit",
+                    "href": "/bookVisit"
+                  }
+                ]
+              },
+              {
+                "title": "Stories",
+                "links": [
+                  {
+                    "label": "Blog",
+                    "href": "/blog"
+                  },
+                  {
+                    "label": "Gallery",
+                    "href": "/gallery"
+                  },
+                  {
+                    "label": "Voices",
+                    "href": "/testimonials"
+                  },
+                  {
+                    "label": "FAQs",
+                    "href": "/faqs"
+                  }
+                ]
+              },
+              {
+                "title": "Support & Legal",
+                "links": [
+                  {
+                    "label": "Contact",
+                    "href": "/contact"
+                  },
+                  {
+                    "label": "Privacy Policy",
+                    "href": "/privacyPolicy"
+                  },
+                  {
+                    "label": "Terms & Conditions",
+                    "href": "/termsConditions"
+                  },
+                  {
+                    "label": "Disclaimer",
+                    "href": "/disclaimer"
+                  },
+                  {
+                    "label": "Thank You",
+                    "href": "/thankyou"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "PhotoStrip": {
+        "variants": {
+          "EnvironmentPhotoStrip1": {
+            "eyebrow": "Snapshots",
+            "title": "Pages from our field journal",
+            "highlight": "field journal",
+            "photos": [
+              {
+                "image": "/img/ref-sunset-hills.webp",
+                "caption": "Golden hour, Uttarakhand"
+              },
+              {
+                "image": "/img/ref-tiger.webp",
+                "caption": "Tiger territory, Bandhavgarh"
+              },
+              {
+                "image": "/img/kids.webp",
+                "caption": "Our youngest guardians"
+              },
+              {
+                "image": "/img/ref-planting.webp",
+                "caption": "Family planting day"
+              },
+              {
+                "image": "/img/turtle.webp",
+                "caption": "Olive ridley, Odisha"
+              },
+              {
+                "image": "/img/ref-misty-valley.webp",
+                "caption": "Morning mist, Western Ghats"
+              },
+              {
+                "image": "/img/leopard.webp",
+                "caption": "Camera-trap regular"
+              },
+              {
+                "image": "/img/ref-pink-tree.webp",
+                "caption": "Spring bloom"
+              },
+              {
+                "image": "/img/hiker.webp",
+                "caption": "Trail survey crew"
+              },
+              {
+                "image": "/img/ref-lake-mirror.webp",
+                "caption": "Spring-fed lake"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
