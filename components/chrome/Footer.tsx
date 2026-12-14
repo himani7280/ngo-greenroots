@@ -60,8 +60,8 @@ export default function Footer() {
         </div>
 
         <div className="relative z-10 border-t border-white/10 bg-black/15">
-          <div className="container-x flex flex-col items-center justify-between gap-3 py-6 text-[13px] text-white/60 md:flex-row">
-            <p>{f.copyright} <span className="hidden lg:inline">· {f.taxNote}</span></p>
+          <div className="container-x flex flex-col items-center justify-between gap-3 py-6 text-center text-[13px] text-white/60 md:flex-row md:flex-wrap md:text-left lg:flex-nowrap">
+            <p>{f.copyright} {f.poweredBy.label}{" "}<a href={f.poweredBy.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-white/80 underline-offset-4 transition hover:text-lime hover:underline">{f.poweredBy.name}</a></p>
             <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1">
               {f.legalLinks.map((l) => <li key={l.href}><Link href={l.href} className="hover:text-lime">{l.label}</Link></li>)}
             </ul>

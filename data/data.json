@@ -4548,7 +4548,8 @@
                 }
               ],
               "taxNote": "Donations are eligible for 80G tax benefits. Reg. No. 00000/2009 (demo).",
-              "copyright": "© 2026 GreenRoots Foundation. All rights reserved."
+              "copyright": "Copyright © 2026 GreenRoots Foundation. All rights reserved.",
+              "poweredBy": { "label": "Powered by", "name": "Lestow", "href": "https://lestow.com" }
             }
           }
         }
